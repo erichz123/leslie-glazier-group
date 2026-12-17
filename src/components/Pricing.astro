@@ -1,0 +1,14 @@
+---
+import Thumb from './Thumb.astro'; import Btn from './Btn.astro'; import { rich } from '../lib/media';
+const { data, class: cls } = Astro.props;
+---
+<section class:list={['pricing-inner-section', cls]}><div class="container"><div class="row pricing-row flex-row-reverse align-items-center">
+  <div class="col-lg-6 col-12"><Thumb src={data.image} alt={data.titles[0]} /></div>
+  <div class="col-lg-6 col-12"><div class="pricing-inner-content">
+    {data.label && <span class="sm-title">{data.label}</span>}
+    {data.titles.map((t: string) => <h2 class="main-title">{t}</h2>)}
+    <Fragment set:html={rich(data.html)} />
+    {data.button && <div class="home-banner-section__buttons"><Btn href={data.button.href} icon="i-btn-arrow">{data.button.text}</Btn></div>}
+    {data.stats.length > 0 && <div class="mt-4 pt-3 state">{data.stats.map((s: any) => <div class="item"><span class="num d-block">{s.num}</span><span class="text d-block mt-md-4 mt-3">{s.text}</span></div>)}</div>}
+  </div></div>
+</div></div></section>

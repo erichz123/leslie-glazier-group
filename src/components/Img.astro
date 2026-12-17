@@ -1,0 +1,7 @@
+---
+import { media } from '../lib/media';
+interface Props { src?: string | null; alt?: string; sizes?: string; eager?: boolean; class?: string }
+const { src, alt = '', sizes = '(max-width: 767px) 100vw, 50vw', eager = false, class: cls } = Astro.props;
+const m = media(src);
+---
+{m && <img src={m.src} srcset={m.sm ? `${m.sm} 800w, ${m.src} ${m.w}w` : undefined} sizes={m.sm ? sizes : undefined} width={m.w} height={m.h} alt={alt} class={cls} loading={eager ? 'eager' : 'lazy'} decoding="async" />}

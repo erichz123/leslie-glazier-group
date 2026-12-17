@@ -1,0 +1,7 @@
+---
+import Img from './Img.astro';
+const { src, alt, href, sizes, class: cls = 'img-shine', ...rest } = Astro.props;
+---
+<div class:list={['thumbnail-container object-fit', cls]} {...rest}>
+  <div class="thumbnail">{href ? <a href={href} aria-label={alt}><Img src={src} alt={alt} sizes={sizes} /></a> : <Img src={src} alt={alt} sizes={sizes} />}</div>
+</div>

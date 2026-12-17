@@ -1,0 +1,15 @@
+---
+import { mediaUrl, rich } from '../lib/media';
+const { hero } = Astro.props;
+// Exactly one line is the page <h1>
+const h1 = Math.max(0, hero.lines.findIndex((l: any) => l.kind === 'main'));
+---
+<section class="home-banner-section" style={`background-image:url('${mediaUrl(hero.image)}')`}>
+  <div class="home-banner-section__overlay"></div>
+  <div class="container home-banner-section__container"><div class="row home-banner-section__row">
+    <div class="col-12 home-banner-section__content">
+      {hero.lines.map((l: any, i: number) => { const Tag = i === h1 ? 'h1' : 'div'; return <Tag class:list={[`${l.kind}-title`, l.kind === 'main' && 'text-white']}>{l.text}</Tag>; })}
+      {hero.description && <div class="home-banner-section__description" set:html={rich(hero.description)} />}
+    </div>
+  </div></div>
+</section>

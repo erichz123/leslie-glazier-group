@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/featured-properties.css'; import Hero from '../components/Hero.astro'; import Btn from '../components/Btn.astro'; import Icon from '../components/Icon.astro'; import PropertyCard from '../components/PropertyCard.astro';
+import pages from '../data/pages.json'; import props from '../data/properties.json'; import { plain, clip } from '../lib/media';
+const hero = pages['featured-properties'].hero;
+---
+<Base bodyClass="page-id-366" title="Featured Properties" description={clip(plain(hero.description))} image={hero.image}><main class="site-main">
+  <Hero hero={hero} />
+  <section class="feature-request text-center"><div class="container"><Btn kind="primary" class="btn-feature-request" icon="i-btn-arrow">Request Exclusive Private Listings</Btn></div></section>
+  <section class="featured-properties-section section-gap"><div class="container">
+    <div class="row gy-4" id="property-list">{props.map((p, i) => <PropertyCard p={p} hidden={i >= 9} />)}</div>
+    <div class="text-center mt-4 pt-1"><button type="button" class="btn btn-secondary" data-load-more="property-list">Load More <span class="icon"><Icon name="i-btn-arrow" /></span></button></div>
+  </div></section>
+</main></Base>

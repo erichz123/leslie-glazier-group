@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/about.css'; import Hero from '../components/Hero.astro'; import Strategy from '../components/Strategy.astro'; import Pricing from '../components/Pricing.astro'; import Cta from '../components/Cta.astro';
+import pages from '../data/pages.json'; import { plain, clip } from '../lib/media';
+const d = pages.about;
+---
+<Base bodyClass="page-id-8998 page-template-tbl-about" title="About Leslie Glazier" description={clip(plain(d.pricing.html))} image={d.pricing.image}><main>
+  <Hero hero={d.hero} /><Pricing data={d.pricing} class="section-gap" />
+  <section class="marketing-section section-gap about"><div class="container"><div class="content-top text-center"><h2 class="main-title mt-3 mb-3">{d.marketing.title}</h2><Fragment set:html={d.marketing.html} /></div></div></section>
+  <Strategy items={d.strategy} about />
+  <section class="real-estate-section section-gap about"><div class="container" data-aos="fade-down"><div class="counter">{d.counter.map((c) => <div class="box"><h4 class="num">{c.num}</h4><div class="text"><p>{c.text}</p></div></div>)}</div></div></section>
+  <Cta data={d.cta} class="about" /><section class="footnot-section"><div class="container"><p>{d.footnote}</p></div></section>
+</main></Base>

@@ -1,0 +1,21 @@
+---
+import Thumb from './Thumb.astro'; import Btn from './Btn.astro'; import { rich } from '../lib/media';
+const { items, about = false } = Astro.props;
+---
+<section class:list={['strategy-section section-gap my-md-0 my-4', about && 'about']}>
+  <div class={about ? 'container' : 'container-fluid p-0'}>
+    {items.map((s: any) => (
+      <div class="strategy-item"><div class="row g-0 align-items-center">
+        <div class="col-lg-8 content-col"><div class="strategy-content">
+          <h2 class="main-title">{s.title}</h2>
+          <div class="strategy-description">
+            <Fragment set:html={rich(s.html).replace(/<ul>/g, '<ul class="strategy-list">')} />
+            {s.button && <div class="mt-4 pt-3"><Btn href={s.button.href} icon="i-btn-arrow" class={/Private Listings/.test(s.button.text) && "btn-feature-request"}>{s.button.text}</Btn></div>}
+            {s.sold && <div class="sold-text mt-4" set:html={rich(s.sold)} />}
+          </div>
+        </div></div>
+        <div class="col-lg-4 img-col"><div class="strategy-image"><Thumb src={s.image} alt={s.title} /></div></div>
+      </div></div>
+    ))}
+  </div>
+</section>

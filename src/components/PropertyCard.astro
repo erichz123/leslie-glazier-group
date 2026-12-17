@@ -1,0 +1,15 @@
+---
+import Img from './Img.astro';  import { factsOf, media } from '../lib/media';
+const { p, ...rest } = Astro.props; const href = `/${p.slug}/`;
+const facts = factsOf(p).map((v, i) => [v, ['Portfolio-logo', 'Portfolio-logo1', 'Portfolio-logo2'][i]]).filter(([v]) => v);
+---
+<div class="col-lg-4 col-md-6" {...rest}><div class="featured-properties-section__card img-shine">
+  <div class="thumbnail-container object-fit"><div class="thumbnail"><a href={href} aria-label={p.title}><Img src={media(p.image) ? p.image : p.gallery[0]} alt={p.title} sizes="(max-width:767px) 100vw, 420px" /></a></div></div>
+  <div class="featured-properties-section__overlay"><div class="featured-properties-section__content">
+    <p class="featured-properties-text">{p.status}</p>
+    <h2 class="featured-properties-section__address ff-quaternary"><a href={href}>{p.title}</a></h2>
+    <div class="featured-properties-section__details"><div class="d-flex left-featured align-items-center">
+      {facts.map(([v, i]) => <div class="d-flex featured-icon align-items-center"><img src={`/theme/${i}.svg`} alt="" /><span>{v}</span></div>)}
+    </div><div class="right-featured"><span>{p.price}</span></div></div>
+  </div></div>
+</div></div>

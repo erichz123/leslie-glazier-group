@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro'; import Hero from '../components/Hero.astro'; import Icon from '../components/Icon.astro'; import Cta from '../components/Cta.astro';
+import pages from '../data/pages.json'; import cats from '../data/vendors.json';
+const d = pages['leslies-trusted-vendors'];
+---
+<Base bodyClass="page-id-252 page-template-trusted-vendors" title="Trusted Vendor Directory" description="Service professionals Leslie Glazier recommends in Chicago and the North Shore, from contractors and inspectors to attorneys and movers." image={d.hero.image}>
+  <Hero hero={d.hero} />
+  <main class="site-main trusted-vendor-page"><div class="container">
+    <form class="vendor-search-wrapper" role="search"><div class="vendor-search-box"><span class="search-icon"><Icon name="i-search" /></span><input type="text" id="vendorSearch" aria-label="Search vendors" placeholder="Search by vendor or business name" /><button type="submit" id="vendorSearchBtn">Search</button></div></form>
+    <div class="vendor-tabs-wrapper"><div class="vendor-tabs">{cats.map((c, i) => <a href={`#${c.id}`} class:list={['vendor-tab', !i && 'active']} data-tab={c.id}>{c.name}</a>)}</div>
+      <div class="vendor-tab-content">
+      {cats.map((c, i) => <section id={c.id} class:list={['vendor-panel', !i && 'active']}><h4 class="mb-3">{c.name}</h4><div class="vendor-details">
+        {c.vendors.map((v) => <div class="vendor-detail-item"><h5 class="vendor-detail-title">{v.name}</h5>{(v.rows as any[]).map((r) => <p class="vendor-detail-list"><strong>{r.label}:</strong> {r.href ? <a href={r.href} target={/^http/.test(r.href) ? '_blank' : undefined} rel={/^http/.test(r.href) ? 'noopener' : undefined}>{r.value}</a> : r.value}</p>)}</div>)}
+      </div></section>)}<p id="vendorNoResults" role="status" hidden>No vendors found.</p></div></div>
+  </div></main>
+  <Cta data={d.cta} />
+</Base>
+<script>
+  const q = (s: string, r: ParentNode = document) => [...r.querySelectorAll<HTMLElement>(s)];
+  const tabs = q('.vendor-tab'), panels = q('.vendor-panel'), input = document.getElementById('vendorSearch') as HTMLInputElement, none = document.getElementById('vendorNoResults')!, bar = q('.vendor-tabs')[0];
+  const pick = (id: string, go = false) => {
+    q('.vendor-detail-item').forEach((v) => (v.hidden = false)); bar.hidden = false; none.hidden = true;
+    panels.forEach((p) => p.classList.toggle('active', p.id === id)); tabs.forEach((t) => t.classList.toggle('active', t.dataset.tab === id));
+    if (go) document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  };
+  const search = () => {
+    const w = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean); if (!w.length) return pick(tabs[0].dataset.tab!);
+    let n = 0; bar.hidden = true;
+    panels.forEach((p) => {
+      const c = p.querySelector('h4')!.textContent!.toLowerCase(); let m = 0;
+      q('.vendor-detail-item', p).forEach((v) => { const t = c + ' ' + v.textContent!.toLowerCase(); v.hidden = !w.every((x) => t.includes(x)); if (!v.hidden) m++; });
+      p.classList.toggle('active', m > 0); n += m;
+    });
+    none.hidden = n > 0;
+  };
+  tabs.forEach((t) => t.addEventListener('click', (e) => { e.preventDefault(); input.value = ''; pick(t.dataset.tab!, true); history.replaceState(null, '', '#' + t.dataset.tab); }));
+  document.querySelector('.vendor-search-wrapper')!.addEventListener('submit', (e) => { e.preventDefault(); search(); }); input.addEventListener('input', search);
+  const hash = () => { const id = location.hash.slice(1); if (panels.some((p) => p.id === id)) pick(id); }; hash(); addEventListener('hashchange', hash);
+</script>

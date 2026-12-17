@@ -1,0 +1,13 @@
+// Exercise the interactive parts of the built site
+import {chromium} from 'playwright-core';const B='http://localhost:4321';const b=await chromium.launch({channel:'chrome'});
+const p=await b.newPage({viewport:{width:1440,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));const ok=(n,v)=>console.log(v?'PASS':'FAIL',n);
+await p.goto(B+'/featured-properties/');const vis=()=>p.locator('#property-list > :visible').count();let a=await vis();await p.click('[data-load-more]');let c=await vis();ok(`properties load more ${a}->${c}`,a===9&&c===18);
+for(let i=0;i<30&&await p.locator('[data-load-more]').isVisible();i++)await p.click('[data-load-more]');ok('all 173 reachable: '+await vis(),await vis()===173);
+await p.goto(B+'/200-w-grand-ave-1501/');await p.click('.property-gallery-section__link >> nth=0');ok('gallery opens',await p.locator('.lightbox img').isVisible());const s1=await p.getAttribute('.lightbox img','src');await p.keyboard.press('ArrowRight');ok('gallery next',await p.getAttribute('.lightbox img','src')!==s1);await p.keyboard.press('Escape');ok('gallery closes',!await p.locator('.lightbox').isVisible());
+await p.goto(B+'/leslies-trusted-vendors/');await p.fill('#vendorSearch','plumb');ok('vendor search: '+await p.locator('.vendor-detail-item:visible').count(),await p.locator('.vendor-detail-item:visible').count()>0);await p.fill('#vendorSearch','zzzz');ok('vendor none',await p.locator('#vendorNoResults').isVisible());await p.fill('#vendorSearch','');await p.click('.vendor-tab >> text=Locksmith');ok('vendor tab',(await p.locator('.vendor-panel.active h4').textContent())==='Locksmith');
+await p.goto(B+'/sellers/');await p.click('summary >> nth=2');ok('faq accordion',await p.locator('details[open]').count()===1);
+await p.goto(B+'/blog/?q=divorce');ok('blog search: '+await p.textContent('#search-note'),await p.locator('#post-list > :visible').count()>0);
+await p.goto(B+'/');await p.locator('.client-stories__video-button').first().evaluate(e=>e.click());ok('video lightbox',await p.locator('.lightbox iframe').count()===1);await p.keyboard.press('Escape');
+await p.goto(B+'/contact/');await p.click('#contact-form button');ok('form blocks empty submit',await p.locator('#contact-form :invalid').count()>0&&(await p.textContent('.form-status'))==='');
+await p.setViewportSize({width:390,height:800});await p.goto(B+'/');await p.click('.menu-bar');await p.waitForTimeout(700);ok('mobile menu opens',await p.locator('.menu >> text=Blog').isVisible());await p.keyboard.press('Escape');ok('mobile menu closes',!await p.locator('.nav-wrap.active').count());
+ok('no JS errors '+errs.join(),!errs.length);await b.close();

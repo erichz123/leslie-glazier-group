@@ -1,0 +1,8 @@
+---
+import Btn from './Btn.astro';
+const { data, class: cls } = Astro.props;
+---
+<section class:list={['footer-cta section-gap', cls]}><div class="container"><div class="row"><div class="col-12">
+  <div class="footer-cta-content text-center"><h2 class="main-title text-white mt-3">{data.title}</h2>{data.text && <p class="text-white">{data.text}</p>}</div>
+  {data.button && <div class="footer-section__buttons d-flex justify-content-center"><Btn kind="primary" class="fw-bold" href={data.button.href}>{data.button.text}</Btn></div>}
+</div></div></div></section>

@@ -1,0 +1,291 @@
+/* Search Listings start */
+
+.search-listings {
+    position: relative;
+    overflow: hidden;
+}
+
+.search-listings::after {
+    content: "";
+    position: absolute;
+    width: 1008px;
+    height: 462px;
+    top: 0;
+    left: 0;
+    background: url(/theme/real-estate-bg-1.webp);
+    background-size: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.search-listings .listings-main {
+    display: flex;
+    gap: 25px;
+    max-width: 945px;
+    margin: auto;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.search-listings .listings-item {
+    flex-shrink: 0;
+    flex-grow: 1;
+    width: 17%;
+}
+
+.search-listings .listings-select {
+    position: relative;
+    border: 1px solid rgba(130, 118, 110, 1);
+    padding: 10px 0;
+}
+
+.search-listings .listings-select::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 7px;
+    top: 20px;
+    right: 14px;
+    background: url(/theme/arrow.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.search-listings .listings-select select {
+    appearance: none;
+    padding: 0 25px 0 20px;
+    border: none;
+    width: 100%;
+    background: transparent;
+    color: rgba(86, 100, 107, 1);
+    font-size: var(--fs-md);
+    line-height: normal;
+}
+
+.search-listings .listings-item .btn {
+    width: 100%;
+}
+
+@media(max-width:1399.98px) {
+    .search-listings .listings-main {
+        max-width: 1000px;
+    }
+}
+
+@media(max-width:1199.98px) {
+    .search-listings .listings-main {
+        gap: 16px;
+    }
+}
+
+@media(max-width:991.98px) {
+    .search-listings .listings-main {
+        justify-content: center;
+        gap: 20px;
+    }
+    .search-listings .listings-item {
+        width: 48%;
+    }
+}
+
+@media(max-width:500.98px) {
+    .search-listings .listings-item {
+        width: 100%;
+    }
+    .search-listings .listings-select select {
+        padding: 0 10px;
+    }
+}
+
+/* Search Listings end */
+
+
+/* =========================================================
+   FEATURED PROPERTIES SECTION
+   ========================================================= */
+
+.featured-properties-section {
+    position: relative;
+    overflow: hidden;
+    background: #BECCCC;
+    display: block;
+    top: 0;
+    right: 0;
+}
+
+/* Keep content above decorations */
+.featured-properties-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.featured-properties-section .featured-properties-section__header {
+    margin-bottom: 53px;
+}
+
+.featured-properties-section .featured-properties-section__description {
+    margin: 0 auto;
+    color: var(--TertiaryColor);
+    font-size: var(--fs-lg);
+    font-weight: var(--fw-400);
+    line-height: 1.6;
+}
+
+.featured-properties-section .featured-sm-title {
+    margin-bottom: 30px;
+}
+
+.featured-properties-section__header .main-title {
+    color: var(--TertiaryColor);
+    margin-bottom: 30px;
+}
+
+.featured-properties-section .featured-properties-section__card {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.featured-properties-section .featured-properties-section__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+/* Dark gradient */
+.featured-properties-section .featured-properties-section__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    background: linear-gradient(180deg, rgba(var(--BlackColorRGBA), 0) 35.84%, rgba(28, 33, 41, 0.93) 98.03%);
+    pointer-events: none;
+}
+
+
+/* Card content */
+.featured-properties-section .featured-properties-section__content {
+    width: 100%;
+    padding: 0 20px 17px;
+}
+
+
+/* Address */
+.featured-properties-section .featured-properties-section__address {
+    margin: 0 0 20px;
+    color: var(--WhiteColor);
+    font-weight: var(--fw-600);
+    max-width: 270px;
+    line-height: 26px;
+}
+
+.featured-properties-section .featured-properties-section__details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--WhiteColor);
+}
+
+.featured-properties-section .featured-properties-section__details img {
+    width: 16px;
+    height: 16px;
+}
+
+.featured-properties-section .featured-properties-section__details span {
+    font-size: 12px;
+    line-height: normal;
+}
+
+.featured-properties-section .featured-properties-section__details .featured-icon {
+    gap: 5px;
+}
+
+.featured-properties-section .featured-properties-section__details .left-featured {
+    gap: 12px;
+}
+
+.featured-properties-section .right-featured span {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-700);
+    line-height: normal;
+}
+
+.featured-properties-section .featured-btn {
+    margin-top: 60px;
+}
+.featured-properties-section .featured-properties-text{
+	          right: 8px;
+    position: absolute;
+    top: 10px;
+    color: #fff;
+    background-color: var(--TertiaryColor);
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+@media (max-width: 1399px) {
+    .featured-properties-section .featured-properties-section__details .left-featured {
+        gap: 6px;
+    }
+
+    .featured-properties-section .featured-properties-section__details .featured-icon {
+        gap: 4px;
+    }
+
+    .featured-properties-section .featured-properties-section__details img {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (max-width: 1299px) {
+    .featured-properties-section .featured-properties-section__details span {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .featured-properties-section .featured-properties-section__details span {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 991px) {
+    .featured-properties-section .featured-properties-section__header {
+        margin-bottom: 30px;
+    }
+
+    .featured-properties-section .featured-btn {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 767px) {
+    .featured-properties-section .featured-properties-section__card .thumbnail-container {
+        padding-bottom: 75%;
+    }
+
+    .featured-properties-section .featured-properties-section__header .main-title {
+        margin-bottom: 18px;
+    }
+}
+.feature-request{
+	    background: #BECCCC;
+	padding-top:50px;
+}
+.feature-request .btn-feature-request{
+	    background: #D29D58;
+	color:#000 !important;
+}
+.feature-request .btn-feature-request svg path {
+	   
+	stroke:#000 !important;
+}
+@media (max-width: 575.98px) {
+   .feature-request .btn-feature-request {
+        font-size:14px;
+    }
+}

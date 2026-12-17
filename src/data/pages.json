@@ -1,0 +1,657 @@
+{
+ "sellers": {
+  "hero": {
+   "image": "2026/10/old-mill-exterior.webp",
+   "lines": [
+    {
+     "kind": "main",
+     "text": "Sell With Strategy."
+    },
+    {
+     "kind": "bottom",
+     "text": "Move With Confidence"
+    }
+   ],
+   "description": "<p>Every home deserves a thoughtful strategy, and every seller deserves experienced guidance. From pricing and preparation to marketing and negotiation, I bring local market knowledge, strategic insight, and personal attention to position your home effectively and guide you through every step of the sale.</p>"
+  },
+  "strategy": [
+   [
+    {
+     "title": "The Right Price. The Right Strategy.",
+     "html": "<p>A successful sale starts with a clear understanding of your home’s value, the competition, and what today’s buyers are looking for. I combine local market knowledge, comparable sales, and a careful evaluation of your property to develop a pricing strategy that positions your home competitively and helps you pursue the strongest possible outcome.</p>",
+     "button": {
+      "text": "What’s My Home Worth?",
+      "href": "#"
+     },
+     "sold": "",
+     "image": "2026/10/10.02leslieglazier-35.jpg"
+    },
+    {
+     "title": "Preparing and Staging Your Home for Sale",
+     "html": "<p>Before listing, I help you decide which repairs, updates, and staging choices are worth making so you can focus your budget on what buyers will notice most.</p>",
+     "button": null,
+     "sold": "<h4>\n                                                Sold for $200,000 Above Asking                                            </h4>\n                                        \n                                                                                    <p>For this Chicago home, the sellers invested $3,500 in staging to highlight the lake views and open layout. Listed at $1,425,000, the home received multiple offers in the first week of showings and sold for $1,625,000.</p>\n<p>Results reflect this specific sale. Individual results vary.</p>",
+     "image": "2026/11/1211-BA.png"
+    }
+   ],
+   [
+    {
+     "title": "The Best Offer Isn't Always the Highest.",
+     "html": "<p>A successful sale involves more than price. Financing, contingencies, timing, and the likelihood of closing all play a role in evaluating an offer.</p>\n<p>I assess each offer carefully, negotiate strategically, and help you understand the strengths, risks, and trade-offs of your options so you can make informed decisions that protect your interests.</p>\n<p>My involvement continues beyond an accepted offer. I work closely with your attorney and other transaction professionals to help navigate inspections, contractual deadlines, and the details leading to closing.</p>",
+     "button": null,
+     "sold": "",
+     "image": "2026/10/1420-LVR-scaled.jpg"
+    },
+    {
+     "title": "You Should Never Have to Wonder.",
+     "html": "<p>Selling a home involves important decisions, and you deserve to know what’s happening at every stage.</p>\n<p>I believe in proactive communication, honest feedback, and personal involvement throughout the process. You’ll understand how your home is being received by the market, what feedback we’re hearing from buyers, and what I recommend as we move forward.</p>\n<p>From the first showing through closing, I’m personally involved, keeping you informed, helping you navigate decisions, and addressing challenges as they arise.</p>",
+     "button": null,
+     "sold": "",
+     "image": "2026/11/1G1A4084-scaled.jpg"
+    }
+   ]
+  ],
+  "marketing": {
+   "title": "More Than a Listing. A Marketing Plan.",
+   "html": "<p>Every home deserves a tailored marketing strategy that highlights its unique features, location, and lifestyle.</p><p>Through professional photography, cinematic videography, thoughtful property descriptions, digital marketing, and targeted broker outreach, I showcase your home to attract the right buyers and position it competitively in the market.</p><p>We’ll also explore Private Exclusive, Private Listing Network, and public MLS exposure to determine the strategy that best aligns with your goals.</p>"
+  },
+  "presentation": {
+   "label": "",
+   "title": "Featured Marketing Services",
+   "description": "",
+   "cards": [
+    {
+     "title": "Professional Photography & Video",
+     "html": "<p>Professional photography, property videography, drone imagery, and compelling property descriptions that showcase your home’s distinctive features, architecture, setting, and appeal to prospective buyers.</p>",
+     "button": null,
+     "image": "2026/11/Professional-Photo-Video.jpeg"
+    },
+    {
+     "title": "Preparing Your Home for Sale",
+     "html": "<p>Personalized guidance on staging, repairs, and strategic improvements to help your home make a strong first impression without unnecessary spending.</p>",
+     "button": null,
+     "image": "2026/11/Preparing-Your-Home-for-Sale.webp"
+    },
+    {
+     "title": "Strategic Marketing & Exposure",
+     "html": "<p>A tailored marketing plan combining digital promotion, brokerage marketing resources, professional visual content, and targeted outreach to generate interest and reach potential buyers.</p>",
+     "button": null,
+     "image": "2026/11/2608-LVR-FP.webp"
+    }
+   ]
+  },
+  "pricing": {
+   "image": "2026/11/Sedg-LVR.webp",
+   "label": "",
+   "titles": [
+    "Your Home Deserves a Thoughtful Plan."
+   ],
+   "html": "<p>Whether you’re ready to sell or simply exploring your options, let’s discuss your home’s value, your goals, and a strategy tailored to your needs. You’ll get thoughtful guidance and a clearer understanding of your options, wherever you are in the process.</p>",
+   "button": {
+    "text": "Let’s Talk About Your Move",
+    "href": "/contact/"
+   },
+   "stats": []
+  },
+  "faq": {
+   "label": "Seller FAQ",
+   "title": "Frequently Asked Questions About Selling a Home in Chicago & the North Shore",
+   "items": [
+    {
+     "q": "How do you determine the right asking price for my home?",
+     "a": "<p>Pricing your home starts with reviewing comparable sales, competing listings, current market conditions, and your property’s unique features, condition, and location. I’ll help you understand how your home compares to others on the market and develop a pricing strategy aligned with your goals.</p>"
+    },
+    {
+     "q": "How long does it take to sell a home in Chicago or the North Shore?",
+     "a": "<p>The time it takes to sell a home in Chicago or the North Shore depends on pricing, property type, location, market conditions, and buyer demand. I’ll review current market activity with you and establish realistic expectations for marketing, negotiations, and closing.</p>"
+    },
+    {
+     "q": "How should I prepare my home for sale?",
+     "a": "<p>Preparing your home for sale may include decluttering, staging, repairs, or selective improvements. I’ll help you identify which steps may improve presentation and appeal to prospective buyers without unnecessary spending.</p>"
+    },
+    {
+     "q": "Is staging worth it when selling a home?",
+     "a": "<p>Home staging can help buyers visualize a property’s layout, scale, and potential. Whether staging makes sense depends on the home, its condition, target audience, and price point. I’ll recommend an approach tailored to your property and marketing strategy.</p>"
+    },
+    {
+     "q": "How will you market my home to attract buyers?",
+     "a": "<p>My home marketing strategy combines professional photography, property videography, drone imagery when appropriate, thoughtful property descriptions, digital marketing, and targeted broker outreach. Each plan is tailored to showcase your home’s distinctive features, architecture, setting, and lifestyle.</p>"
+    },
+    {
+     "q": "Should I sell my home privately or list it on the MLS?",
+     "a": "<p>The right listing strategy depends on your goals, timing, property, and preferences. We’ll discuss Private Exclusive, Private Listing Network, and public MLS exposure, including the benefits, limitations, and trade-offs of each approach. I’ll help you understand your options so you can make an informed decision about how we market your home.</p>"
+    },
+    {
+     "q": "How do you evaluate offers when selling a home?",
+     "a": "<p>The highest offer isn’t always the strongest. I evaluate price alongside financing, contingencies, timing, earnest money, and the likelihood of closing. I’ll explain the strengths and risks of each offer and help you negotiate terms that align with your priorities.</p>"
+    },
+    {
+     "q": "What are the costs of selling a home in Chicago or the North Shore?",
+     "a": "<p>Selling costs may include brokerage compensation, preparation and staging, repairs, attorney fees, title and closing charges, transfer taxes, property tax prorations, and any outstanding mortgage payoff. Costs vary by property and municipality. I’ll help you estimate your potential net proceeds, with final figures reviewed by the appropriate transaction professionals.</p>"
+    },
+    {
+     "q": "What happens if my home doesn’t sell as quickly as expected?",
+     "a": "<p>If your home receives less interest than anticipated, we’ll review buyer feedback, competing properties, pricing, presentation, and marketing activity. Based on current conditions, we can determine whether adjustments may help improve interest and position your home more effectively.</p>"
+    },
+    {
+     "q": "What happens after I accept an offer on my home?",
+     "a": "<p>After an offer is accepted, the transaction typically proceeds through attorney review, inspections, any negotiated repairs or credits, financing and other contractual requirements, and closing. I work closely with your attorney and other transaction professionals to help manage deadlines, communicate developments, and guide you through the process.</p>"
+    }
+   ]
+  }
+ },
+ "buyers": {
+  "hero": {
+   "image": "2026/11/iStock-476988540-scaled.jpg",
+   "lines": [
+    {
+     "kind": "top",
+     "text": "Buying a"
+    },
+    {
+     "kind": "main",
+     "text": "Home in Chicago"
+    },
+    {
+     "kind": "middle",
+     "text": "& the North Shore"
+    },
+    {
+     "kind": "bottom",
+     "text": "Find a Place to Call Home"
+    }
+   ],
+   "description": "<p>Buying a home in Chicago or the North Shore should feel exciting, not overwhelming. I bring experience, local insight, and a thoughtful strategy to help you identify the right opportunities, navigate the market, and make confident decisions.</p>"
+  },
+  "strategy": [
+   [
+    {
+     "title": "I Know What to Look For",
+     "html": "<p>A beautiful home isn’t always a smart purchase. I help buyers look beyond the staging and identify the details that affect value, livability and future resale.</p>\n                                                                            <ul>\n                                            \n                                                \n                                                                                                    <li>\n                                                        What comparable sales really tell us                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Which renovations and improvements are worth paying for                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Layout, natural light, location, and resale considerations                                                    </li>\n                                                \n                                            \n                                        </ul>",
+     "button": null,
+     "sold": "",
+     "image": "2026/11/Wolfram.jpeg"
+    },
+    {
+     "title": "Access You Won’t Find in a Search",
+     "html": "<p>Finding the right home often means looking beyond what’s publicly listed. Through curated property searches, established broker relationships, and proactive outreach, I help buyers discover opportunities that may never appear in a traditional home search, including properties not yet on the market.</p>\n<p>Our search extends beyond public listings:</p>\n                                                                            <ul>\n                                            \n                                                \n                                                                                                    <li>\n                                                        Private Exclusive properties available through approved brokerage channels                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Private Listing Network opportunities that expand the possibilities                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Coming Soon and pre-market properties when available                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Off-market opportunities identified through trusted relationships and direct outreach                                                    </li>\n                                                \n                                            \n                                        </ul>\n                                    \n                                                                            <p>\n                                            Sometimes, finding the right home isn’t about searching harder. It’s about knowing where to look, and who to call.                                        </p>",
+     "button": {
+      "text": "Request Exclusive Private Listings",
+      "href": "#"
+     },
+     "sold": "",
+     "image": "2026/11/02-Front-Entry.jpg"
+    },
+    {
+     "title": "Winning Without Overpaying",
+     "html": "<p>In a competitive market, the strongest offer isn’t always the highest. I look at the entire transaction to develop a strategy that positions you competitively while protecting your interests and financial priorities.</p>\n<p>Every offer is approached with a strategy:</p>\n                                                                            <ul>\n                                            \n                                                \n                                                                                                    <li>\n                                                        Multiple-offer strategy and positioning tailored to the property and the competition                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Knowing when to be aggressive and when to walk away                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Strategic terms and timing that can strengthen an offer beyond price                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        A clear understanding of market value so you can make informed decisions before you compete                                                    </li>\n                                                \n                                            \n                                        </ul>",
+     "button": null,
+     "sold": "",
+     "image": "2026/11/161-e-chicago.jpeg"
+    },
+    {
+     "title": "I’m With You Through the Details",
+     "html": "<p>Buying a home involves important decisions at every stage. I provide hands-on guidance from the initial search through negotiations and closing, helping you navigate the process with clarity, confidence, and a thoughtful strategy.</p>\n                                                                            <ul>\n                                            \n                                                \n                                                                                                    <li>\n                                                        Personal guidance and attention throughout the transaction                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Connections to trusted attorneys, inspectors, and lenders                                                    </li>\n                                                \n                                            \n                                                \n                                                                                                    <li>\n                                                        Clear communication and steady guidance from search to closing                                                    </li>\n                                                \n                                            \n                                        </ul>",
+     "button": null,
+     "sold": "",
+     "image": "2026/11/10.02leslieglazier-38-1.jpg"
+    }
+   ]
+  ],
+  "marketing": {
+   "title": "",
+   "html": ""
+  },
+  "presentation": {
+   "label": "Local Knowledge. Informed Decisions",
+   "title": "Buyer Resources",
+   "description": "<p>Explore practical insights on choosing where to live, understanding homebuying costs, and making a competitive offer in Chicago and the North Shore.</p>",
+   "cards": [
+    {
+     "title": "Chicago or the North Shore? How to Choose Where to Live",
+     "html": "<p>Compare Chicago neighborhoods and North Shore communities, including home styles, commuting options, everyday amenities, and local market considerations, to find the right fit for your lifestyle.</p>",
+     "button": {
+      "text": "Compare Chicago & the North Shore",
+      "href": "#"
+     },
+     "image": "2026/11/Chicago-and-North-Shore-homes.png"
+    },
+    {
+     "title": "What Does It Cost to Buy a Home in Chicago and the North Shore?",
+     "html": "<p>Look beyond the purchase price. Understand down payments, closing costs, property taxes, condo assessments, and ongoing ownership expenses so you can plan your purchase with confidence.</p>",
+     "button": {
+      "text": "Explore Homebuying Costs",
+      "href": "#"
+     },
+     "image": "2026/11/Modern-LVR-HPK-scaled.jpg"
+    },
+    {
+     "title": "How to Make a Competitive Offer on a Chicago-Area Home Without Overpaying",
+     "html": "<p>Learn how comparable sales, property condition, and market activity inform your offer and how negotiation, timing, and contract terms can strengthen your position beyond price.</p>",
+     "button": {
+      "text": "Learn How to Make a Competitive Offer",
+      "href": "#"
+     },
+     "image": "2026/11/shutterstock_1839006739-scaled.jpg"
+    }
+   ]
+  },
+  "pricing": {
+   "image": "2026/11/01_455WWebster_57_FrontView_HiRes-scaled.jpg",
+   "label": "Market Expertise",
+   "titles": [
+    "Chicago & the North Shore.",
+    "Market Knowledge That Matters."
+   ],
+   "html": "<p>Every property and market presents a different opportunity. I help buyers recognize value, navigate competitive multiple-offer situations, anticipate challenges, and negotiate strategically.<br>\nMy knowledge of Chicago and the North Shore, combined with experience and sound judgment, helps buyers evaluate their options, make informed decisions, and approach each purchase with a clear strategy.</p>",
+   "button": null,
+   "stats": [
+    {
+     "num": "$300M+",
+     "text": "Career Sales"
+    },
+    {
+     "num": "20+",
+     "text": "Years of Experience"
+    },
+    {
+     "num": "Chicago & North Shore",
+     "text": "Local Expertise"
+    }
+   ]
+  },
+  "faq": {
+   "label": "Buyer FAQ",
+   "title": "Frequently Asked Questions About Buying a Home in Chicago & the North Shore",
+   "items": [
+    {
+     "q": "How much do I need for a down payment to buy a home?",
+     "a": "<p>Your down payment depends on the purchase price, loan program, and financial circumstances. Some mortgage programs allow lower down payments, while others may require more. I can connect you with a trusted lender to explore your options and understand your overall budget early in the process.</p>"
+    },
+    {
+     "q": "How long does it take to buy a home in Chicago or the North Shore?",
+     "a": "<p>The timeline varies depending on how quickly you find the right property, market conditions, financing, and the terms of your offer. Once a contract is accepted, the time to closing depends on the transaction and its requirements. We’ll establish a realistic timeline based on your situation.</p>"
+    },
+    {
+     "q": "Do you work with first-time homebuyers?",
+     "a": "<p>Absolutely. I guide first-time buyers through every stage of the process, from preparing financially and finding the right property to evaluating offers, navigating inspections, and closing. My goal is to make sure you understand your options and feel confident at each step.</p>"
+    },
+    {
+     "q": "Can you help me buy in both Chicago and the North Shore suburbs?",
+     "a": "<p>Yes. I work with buyers exploring Chicago neighborhoods and North Shore communities. We can compare property styles, price ranges, local amenities, commuting considerations, and other factors important to your lifestyle and goals.</p>"
+    },
+    {
+     "q": "Can you help me find homes that aren’t publicly listed?",
+     "a": "<p>Yes. Through professional relationships, approved brokerage channels, and proactive outreach, I can help you explore eligible private, pre-market, and off-market opportunities when available. Access varies by property, and these opportunities are not guaranteed.</p>"
+    },
+    {
+     "q": "How do I make a competitive offer without overpaying?",
+     "a": "<p>A strong offer starts with understanding the property’s value, comparable sales, and the level of competition. I help buyers evaluate price, terms, contingencies, and timing to develop a strategy that reflects their goals and financial limits.</p>"
+    },
+    {
+     "q": "What should I look for when evaluating a home?",
+     "a": "<p>Beyond appearance, consider comparable sales, property condition, layout, potential renovation costs, location, maintenance requirements, and future resale considerations. Inspections and other appropriate due diligence can help you understand the property’s condition before proceeding.</p>"
+    },
+    {
+     "q": "What costs should I budget for beyond the down payment?",
+     "a": "<p>Buyers should account for closing costs, lender fees, inspections, insurance, property taxes, and ongoing maintenance, as applicable. The amounts vary by property and financing arrangements, so it’s important to review the full cost of ownership with your lender and other qualified professionals before making an offer.</p>"
+    },
+    {
+     "q": "Do I need a buyer-broker agreement?",
+     "a": "<p>Depending on the services provided and applicable rules, a written agreement may be required before certain brokerage activities. I explain the scope of representation, services, and compensation clearly so you understand the terms before proceeding.</p>"
+    }
+   ]
+  },
+  "stories": [
+   {
+    "name": "",
+    "html": "",
+    "video": "https://www.youtube.com/embed/w7202AFPSzI?si=x4V3JEQnF6hgSkby",
+    "image": "2026/11/image.png"
+   },
+   {
+    "name": "P. Finegan",
+    "html": "<p>Leslie was professional, thoughtful, and extremely knowledgeable. We are brand new to Chicago, and<br>\nshe went out of her way to educate us and help us get to know the city. She showed the right balance<br>\nof listening and adding her opinion to help us find the house that works best for our family. Finally, she<br>\nhas gone above and beyond to help us get acclimated to the city by sharing fun things to do and<br>\nrestaurant recommendations. Highly recommend using her to help find your next home!</p>",
+    "image": null
+   },
+   {
+    "name": "D. Gordon",
+    "html": "<p>We had an exceptional experience working with Leslie. From the very first time we met her, we knew<br>\nwe wanted her to lead our home sale. Her professionalism, confidence, and deep knowledge of the<br>\nmarket immediately stood out. Leslie was incredibly organized and put together a comprehensive plan<br>\nand detailed checklist to get our condo market-ready quickly and strategically. Her preparation and<br>\nguidance made the entire process feel seamless and manageable……</p>",
+    "image": null
+   },
+   {
+    "name": "L. Stone",
+    "html": "<p>Leslie understood exactly what we were looking for and helped us navigate a competitive market with confidence. Her advice, attention to detail, and negotiation skills made all the difference. We always felt we had someone experienced looking out for our best interests.</p>",
+    "image": null
+   },
+   {
+    "name": "Siba D.",
+    "html": "<p>Leslie was fantastic to work with. She is professional, trustworthy, detail oriented, and excellent at her job. She was very understanding, patient, and helped us navigate through difficult situation by consistently providing advice and setting realistic explanations. Additionally, she was heavily involved in all aspects of the sale process from providing recommendations to make sure the house shows well at the beginning until the end by facilitating a smooth close. As a result, our place sold in 2.5 weeks in a tough market where no one thought we would sell this quickly. I highly recommend working with Leslie and I am very thankful for her service!</p>",
+    "image": null
+   },
+   {
+    "name": "Jason W",
+    "html": "<p>Leslie Glazier is an outstanding real estate agent! Her professionalism, deep market knowledge, and genuine care for me made the entire process smooth and stress-free. She was always responsive, proactive, and truly went above and beyond to ensure I found the perfect home. Highly recommend Leslie to anyone looking for a dedicated and trustworthy real estate expert! </p>",
+    "image": null
+   },
+   {
+    "name": "Patrick F",
+    "html": "<p>Leslie was professional, thoughtful, and extremely knowledgeable. We are brand new to Chicago, and she went out of her way to educate and help us get to know the city. She showed the right balance of listening and adding her opinion to help us find the house that works best for our family. Finally, she has gone above and beyond to help us get acclimated to the city by sharing fun things to do and restaurant recommendations. Highly recommend using her to help find your next home!</p>",
+    "image": null
+   },
+   {
+    "name": "Scott L",
+    "html": "<p>I’ve worked with Leslie on the purchase a home and because that experience was so great, I worked with her on the sale of that same home. Both were driven by corporate relocations. Leslie’s expertise in the Chicago market was unparalleled. That combined with her personable approach toward building an understanding of your needs made her an absolute joy to work with. I highly recommend working with Leslie for your buying and selling real-estate needs</p>",
+    "image": null
+   },
+   {
+    "name": "Ben H.",
+    "html": "<p>Leslie is amazing. We were out of state buyers so required some extra attention. From virtual showings to needing her to do things on our behalf in our absence, she was by our side every step of the way. It was clear from day 1 that she had our best interest at the forefront of everything she did. She’s incredibly knowledgeable and the ultimate professional. Highly recommend! </p>",
+    "image": null
+   },
+   {
+    "name": "Becky F",
+    "html": "<p>Working with Leslie has been the most incredible experience. Her knowledge of the real estate industry, her calm demeanor and her go getter attitude has made one of life’s most stressful moments very easy and comfortable. She gave us sound advice from the moment we contacted her and throughout the whole process! She helped us get ready to list quickly, did an amazing job of marketing our place and had us four offers over asking price on the first day! We are so grateful for Leslie and her team and would highly recommend her for any real estate transaction! Thank you for all your help and guidance!</p>",
+    "image": null
+   },
+   {
+    "name": "Nika L",
+    "html": "<p>Leslie is an amazing realtor and has become a friend! She knows the Chicago market in and out and has the best recommendations for vendors, contractors, restaurants, you name it! My husband and I have worked with Leslie on purchasing our new home, renting out our previous home, and will continue to work with her for many years to come!</p>",
+    "image": null
+   },
+   {
+    "name": "T.W",
+    "html": "<p>Leslie is knowledgeable, articulate and the utmost professional. Her communication and follow through is gold standard. She brings so much of her expertise to the table when working on any real estate situation. On a personal note, Leslie is warm, engaging and a very kind person. Any client deciding on a professional to hire for any real estate needs should not hesitate and will not be disappointed. I am completely comfortable and confident when referring Leslie and know she will treat them as if they are family.</p>",
+    "image": null
+   }
+  ],
+  "storiesHead": [
+   "Client Stories",
+   "In Their Own Words"
+  ]
+ },
+ "about": {
+  "hero": {
+   "image": "2026/11/Contact-page.webp",
+   "lines": [
+    {
+     "kind": "top",
+     "text": "About Leslie"
+    }
+   ],
+   "description": ""
+  },
+  "pricing": {
+   "image": "2026/12/10.02leslieglazier-72.jpg",
+   "label": "",
+   "titles": [
+    "Chicago & North Shore Real Estate Broker"
+   ],
+   "html": "<p>Leslie Glazier is a top 1% Chicago-area residential real estate broker with @properties Christie’s International Real Estate. With more than 20 years of experience and over $300 million in closed residential transactions, she helps buyers and sellers throughout Chicago and the North Shore make confident, informed decisions.*</p><p>Born and raised in Chicago, Leslie combines local knowledge with thoughtful advice and personal attention. Whether clients are purchasing their first home, selling a longtime residence, relocating, or downsizing, she takes time to understand their priorities and guide them through each step.</p>",
+   "button": null,
+   "stats": []
+  },
+  "marketing": {
+   "title": "Experience, Strategy & Personal Attention",
+   "html": "<p>For buyers, Leslie offers insight into neighborhoods, property values, and a home’s potential, along with clear guidance on offers, negotiations, and inspections. Her approach balances listening carefully with helping clients recognize opportunities and make sound decisions.</p><p>For sellers, Leslie develops a tailored plan for preparation, pricing, and marketing. She helps homeowners focus on improvements that matter, presents each property thoughtfully, and manages the details from listing through closing.</p><p>Clients value her responsiveness, practical advice, and steady approach—even when a transaction becomes complicated.</p>"
+  },
+  "strategy": [
+   {
+    "title": "Additional Expertise",
+    "html": "<p>Leslie has held the Certified Divorce Real Estate Expert® (CDRE®) designation since 2019 and is a trained mediator. Her experience includes more than 100 divorce-related real estate transactions, bringing additional perspective to sensitive sales, valuation questions, and complex circumstances.</p>",
+    "button": null,
+    "sold": "",
+    "image": "2026/12/LOGO_CDRE.webp"
+   }
+  ],
+  "counter": [
+   {
+    "num": "TOP 1%",
+    "text": "Broker in Chicago"
+   },
+   {
+    "num": "20+ Years",
+    "text": "In Chicago Real Estate"
+   },
+   {
+    "num": "$300M+",
+    "text": "In Real Estate Transactions"
+   }
+  ],
+  "cta": {
+   "title": "Let’s Connect",
+   "text": "Planning a move in Chicago or the North Shore? Connect with Leslie to discuss your goals and next steps.",
+   "button": {
+    "text": "Let’s Connect",
+    "href": "/contact/"
+   }
+  },
+  "footnote": "* Over $300 million in closed residential transactions: MRED, LLC, based on closed sales data, 2008–2025. Top 1%: MRED, LLC, based on closed sales data, January–December 2025."
+ },
+ "contact": {
+  "hero": {
+   "image": "2026/11/Contact-page.webp",
+   "lines": [
+    {
+     "kind": "middle",
+     "text": "Let’s Chat about Your Real Estate Goals"
+    }
+   ],
+   "description": ""
+  },
+  "cta": null,
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2968.640960208411!2d-87.645913924635!3d41.92207647123679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd313d86f6ef7%3A0x5085d24b9344dd59!2s548%20W%20Webster%20Ave%2C%20Chicago%2C%20IL%2060614%2C%20USA!5e0!3m2!1sen!2sin!4v1796041527370!5m2!1sen!2sin",
+  "consent": "I agree to receive a marketing communication via voice call, AI voice call, text message or similar automated means from Leslie Glazier Group. Consent is not a condition of purchase. Msg/data rates may apply. Msg frequency varies. Reply STOP to unsubscribe. Privacy Policy*"
+ },
+ "neighborhoods": {
+  "hero": {
+   "image": "2026/10/Chicago-Street-Image-scaled.png",
+   "lines": [
+    {
+     "kind": "top",
+     "text": "LOCAL EXPERTISE"
+    },
+    {
+     "kind": "main",
+     "text": "Explore"
+    },
+    {
+     "kind": "middle",
+     "text": "Chicago & North Shore"
+    },
+    {
+     "kind": "bottom",
+     "text": "Neighborhoods"
+    }
+   ],
+   "description": "<p>Compare housing styles, walkability, and lakefront access across Chicago neighborhoods and North Shore communities.</p>"
+  },
+  "cta": null
+ },
+ "featured-properties": {
+  "hero": {
+   "image": "2026/11/iStock-1262572386-scaled.jpg",
+   "lines": [
+    {
+     "kind": "top",
+     "text": "Portfolio"
+    },
+    {
+     "kind": "main",
+     "text": "Featured"
+    },
+    {
+     "kind": "middle",
+     "text": "Properties"
+    }
+   ],
+   "description": "<p>A curated collection of Leslie’s current and recent transactions, representing buyers and sellers throughout Chicago and the North Shore.</p>"
+  },
+  "cta": null
+ },
+ "blog": {
+  "hero": {
+   "image": "2026/11/Blog-Image.png",
+   "lines": [
+    {
+     "kind": "main",
+     "text": "Blog"
+    }
+   ],
+   "description": ""
+  },
+  "cta": null
+ },
+ "leslies-trusted-vendors": {
+  "hero": {
+   "image": "2026/11/Luxury-home-with-designer-paint-patches.png",
+   "lines": [
+    {
+     "kind": "top",
+     "text": "Client Resources"
+    },
+    {
+     "kind": "main",
+     "text": "Trusted Vendor Directory"
+    }
+   ],
+   "description": "<p>Find service professionals I recommend in Chicago and the North Shore.</p>"
+  },
+  "cta": {
+   "title": "Looking for a Chicago or North Shore service professional you don’t see here? I’m happy to help",
+   "text": "",
+   "button": {
+    "text": "Ask Leslie for a Referral",
+    "href": "/contact/"
+   }
+  }
+ },
+ "home": {
+  "work": [
+   "lincoln-park",
+   "gold-coast",
+   "bucktown",
+   "river-north",
+   "evanston",
+   "winnetka",
+   "glencoe",
+   "wilmette"
+  ],
+  "stories": [
+   {
+    "name": "",
+    "html": "",
+    "video": "https://www.youtube.com/embed/w7202AFPSzI?si=x4V3JEQnF6hgSkby",
+    "image": "2026/11/image.png"
+   },
+   {
+    "name": "P. Finegan",
+    "html": "<p>Leslie was professional, thoughtful, and extremely knowledgeable. We are brand new to Chicago, and she went out of her way to educate us and help us get to know the city. She showed the right balance of listening and adding her opinion to help us find the house that works best for our family.Finally, she has gone above and beyond to help us get acclimated to the city by sharing fun things to do and restaurant recommendations. Highly recommend using her to help find your next home!</p>",
+    "image": null
+   },
+   {
+    "name": "D. Gordon",
+    "html": "<p>We had an exceptional experience working with Leslie. From the very first time we met her, we knew we wanted her to lead our home sale. Her professionalism, confidence, and deep knowledge of the market immediately stood out Leslie was incredibly organized and put together a comprehensive plan and detailed checklist to get our condo market-ready quickly and strategically. Her preparation and<br>\nguidance made the entire process feel seamless and manageable…..</p>",
+    "image": null
+   },
+   {
+    "name": "L. Stone",
+    "html": "<p>Leslie understood exactly what we were looking for and helped us navigate a competitive market with confidence. Her advice, attention to detail, and negotiation skills made all the difference. We always felt we had someone experienced looking out for our best interests.</p>",
+    "image": null
+   },
+   {
+    "name": "Siba D.",
+    "html": "<p>Leslie was fantastic to work with. She is professional, trustworthy, detail oriented, and excellent at her job. She was very understanding, patient, and helped us navigate through difficult situation by consistently providing advice and setting realistic explanations. Additionally, she was heavily involved in all aspects of the sale process from providing recommendations to make sure the house shows well at the beginning until the end by facilitating a smooth close. As a result, our place sold in 2.5 weeks in a tough market where no one thought we would sell this quickly. I highly recommend working with Leslie and I am very thankful for her service!</p>",
+    "image": null
+   },
+   {
+    "name": "Jason W",
+    "html": "<p>Leslie Glazier is an outstanding real estate agent! Her professionalism, deep market knowledge, and genuine care for me made the entire process smooth and stress-free. She was always responsive, proactive, and truly went above and beyond to ensure I found the perfect home. Highly recommend Leslie to anyone looking for a dedicated and trustworthy real estate expert! </p>",
+    "image": null
+   },
+   {
+    "name": "Patrick F",
+    "html": "<p>Leslie was professional, thoughtful, and extremely knowledgeable. We are brand new to Chicago, and she went out of her way to educate and help us get to know the city. She showed the right balance of listening and adding her opinion to help us find the house that works best for our family. Finally, she has gone above and beyond to help us get acclimated to the city by sharing fun things to do and restaurant recommendations. Highly recommend using her to help find your next home!</p>",
+    "image": null
+   },
+   {
+    "name": "Scott L",
+    "html": "<p>I’ve worked with Leslie on the purchase a home and because that experience was so great, I worked with her on the sale of that same home. Both were driven by corporate relocations. Leslie’s expertise in the Chicago market was unparalleled. That combined with her personable approach toward building an understanding of your needs made her an absolute joy to work with. I highly recommend working with Leslie for your buying and selling real-estate needs</p>",
+    "image": null
+   },
+   {
+    "name": "Ashley R",
+    "html": "<p>Leslie is amazing. We were out of state buyers so required some extra attention. From virtual showings to needing her to do things on our behalf in our absence, she was by our side every step of the way. It was clear from day 1 that she had our best interest at the forefront of everything she did. She’s incredibly knowledgeable and the ultimate professional. Highly recommend! </p>",
+    "image": null
+   },
+   {
+    "name": "Ben H.",
+    "html": "<p>Leslie is fantastic! Helped with a combination sell/buy transaction in Lincoln Park. Extremely knowledgeable about the neighborhood to help with setting sales price that drove multiple offers and a competitive bid situation (landed top dollar!). Highly communicative throughout transaction timelines, ensuring my wife and I understood steps and felt comfortable throughout the processes. Very helpful perspective in negotiating purchase price, inspection items, etc. Overall, made buying and selling as simple, easy, and quick as we possibly could have imagined. Highly recommend and will work with Leslie again in the future!</p>",
+    "image": null
+   },
+   {
+    "name": "Becky F",
+    "html": "<p>Working with Leslie has been the most incredible experience. Her knowledge of the real estate industry, her calm demeanor and her go getter attitude has made one of life’s most stressful moments very easy and comfortable. She gave us sound advice from the moment we contacted her and throughout the whole process! She helped us get ready to list quickly, did an amazing job of marketing our place and had us four offers over asking price on the first day! We are so grateful for Leslie and her team and would highly recommend her for any real estate transaction! Thank you for all your help and guidance!</p>",
+    "image": null
+   },
+   {
+    "name": "Nika L",
+    "html": "<p>Leslie is an amazing realtor and has become a friend! She knows the Chicago market in and out and has the best recommendations for vendors, contractors, restaurants, you name it! My husband and I have worked with Leslie on purchasing our new home, renting out our previous home, and will continue to work with her for many years to come!</p>",
+    "image": null
+   },
+   {
+    "name": "T.W",
+    "html": "<p>Leslie is knowledgeable, articulate and the utmost professional. Her communication and follow through is gold standard. She brings so much of her expertise to the table when working on any real estate situation. On a personal note, Leslie is warm, engaging and a very kind person. Any client deciding on a professional to hire for any real estate needs should not hesitate and will not be disappointed. I am completely comfortable and confident when referring Leslie and know she will treat them as if they are family.</p>",
+    "image": null
+   }
+  ],
+  "logos": [
+   {
+    "image": "2026/11/real-producers.png",
+    "full": "2026/11/Real-Producers.png"
+   },
+   {
+    "image": "2026/10/CHSO_cover-1-1.jpg",
+    "full": "2026/11/CS-Article.png"
+   },
+   {
+    "image": "2026/10/image.png",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo1.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo2.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo3.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo4.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo5.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo6.svg",
+    "full": null
+   },
+   {
+    "image": "2026/09/logo7.svg",
+    "full": null
+   }
+  ],
+  "posts": [
+   "a-zestimate-is-not-a-fair-market-valuation-what-every-family-law-attorney-should-know",
+   "how-to-choose-the-best-listing-agent-in-chicago-and-the-north-shore-to-sell-your-home-for-the-highest-price",
+   "buying-your-first-home-in-chicago-how-to-choose-the-right-real-estate-broker-and-why-it-matters",
+   "how-to-win-in-a-multiple-offer-situation-in-chicago-and-the-north-shore"
+  ]
+ }
+}

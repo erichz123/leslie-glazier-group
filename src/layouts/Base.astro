@@ -1,0 +1,52 @@
+---
+import '../styles/bootstrap.css'; import '../styles/core.css'; import '../styles/home.css'; import '../styles/properties-details.css'; import '../styles/site.css';
+import Img from '../components/Img.astro'; import Icon from '../components/Icon.astro';
+import { site, telHref } from '../lib/site'; import { mediaUrl } from '../lib/media';
+const { title, bodyClass, description = site.description, image, type = 'website', ld, noindex = false } = Astro.props;
+const full = title ? `${title} | ${site.name}` : `${site.tagline} | ${site.name}`;
+const path = Astro.url.pathname;
+const canonical = new URL(path, site.url).href;
+const og = image ? new URL(mediaUrl(image), site.url).href : undefined;
+const org = { '@context': 'https://schema.org', '@type': 'RealEstateAgent', name: site.name, url: site.url, telephone: site.phone, email: site.email, sameAs: Object.values(site.social), address: site.offices.map(([, a]) => a) };
+const json = (o: unknown) => JSON.stringify(o).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{full}</title>
+  <meta name="description" content={description} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content={type} /><meta property="og:url" content={canonical} /><meta property="og:site_name" content={site.name} />
+  {og && <meta property="og:image" content={og} />}<meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href={mediaUrl('2026/09/fav.webp')} />
+  <link rel="preload" href="/fonts/Montserrat-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/PlayfairDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <script is:inline>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json" is:inline set:html={json(ld ?? org)} />
+</head>
+<body class={bodyClass}>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="header-section"><div class="container"><div class="row"><div class="col-12 d-flex align-items-center">
+    <div class="logo"><a href="/"><Img src="2026/09/h-logo.webp" alt={site.name} eager /></a></div>
+    <div class="nav-wrap" id="nav"><button type="button" class="close-icon position-absolute d-xl-none d-flex" aria-label="Close menu"><Icon name="i-close" /></button>
+      <nav class="menu" aria-label="Main"><ul>{site.nav.map(([t, h]) => <li class:list={[path === h && 'current-menu-item']}><a href={h} aria-current={path === h ? 'page' : undefined}>{t}</a></li>)}</ul></nav></div>
+    <div class="overlay"></div>
+    <div class="btn-wrap"><ul class="d-flex align-items-center"><li><span class="label d-block text-uppercase mb-1">Call Leslie</span><a href={telHref} class="num">{site.phone}</a></li>
+      <li><button type="button" class="menu-bar d-xl-none d-block" aria-label="Open menu" aria-controls="nav" aria-expanded="false"><Icon name="i-bar" /></button></li></ul></div>
+  </div></div></div></header>
+  <div id="content"><slot /></div>
+  <footer class="footer"><div class="container">
+    <div class="row gy-4 gy-md-5 gy-xl-0">
+      <div class="col-xl-3 col-lg-4 col-sm-6 col-12"><div class="ftr-brand"><a href="/" class="footer-logo"><Img src="2026/09/leslie-white-logo.webp" alt={site.name} class="logo" /></a><div class="desc"><p>{site.description}</p></div>
+        <div class="social">{Object.entries(site.social).map(([k, u]) => <a href={u} class="s-link" aria-label={k} target="_blank" rel="noopener"><span class="icon"><Icon name={`i-${k}`} /></span></a>)}</div></div></div>
+      {([['Explore', site.explore], ['Resources', site.resources]] as [string, string[][]][]).map(([t, l]) => <div class="col-xl-2 col-lg-4 col-sm-6 col-12"><div class="ftr-col"><span class="ttl">{t}</span><ul class="list">{l.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></div></div>)}
+      <div class="col-xl-3 col-lg-4 col-sm-6 col-12"><div class="ftr-col"><span class="ttl">Offices</span><ul class="list contact">{site.offices.map(([n, a]) => <li><div class="office-info"><span class="icon"><Icon name="i-location" /></span><div><p><strong>{n}</strong></p><p>{a}</p></div></div></li>)}</ul></div></div>
+      <div class="col-xl-2 col-lg-4 col-sm-6 col-12"><div class="ftr-col"><span class="ttl">Direct Contact</span><ul class="list contact"><li><a href={telHref} class="office-info"><span class="icon"><Icon name="i-call" /></span><div><span>{site.phone}</span></div></a></li><li><a href={`mailto:${site.email}`} class="office-info"><span class="icon"><Icon name="i-envelope" /></span><div><span>{site.email}</span></div></a></li><li><Img src="2026/11/bugs_side-by-side_reverse.png" alt="Realtor and Equal Housing Opportunity" class="bug-side" /></li></ul></div></div>
+    </div>
+    <div class="ftr-btm"><div class="row align-items-center"><div class="footer-bottom-italic"><span>Source: based on closed sales volume data from MRED, 1-1-2021 to 12-31-2025</span></div><div class="col-md-6"><div class="copy"><p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p></div></div><div class="col-md-6"><div class="btm-links">{site.privacyUrl && <a href={site.privacyUrl}>Privacy Policy</a>}</div></div></div></div>
+  </div></footer>
+  <dialog class="lightbox" aria-label="Media viewer"><button class="lightbox__close" aria-label="Close">×</button><button class="lightbox__prev" aria-label="Previous">‹</button><div class="lightbox__stage"></div><button class="lightbox__next" aria-label="Next">›</button></dialog>
+  <script>import '../lib/client';</script>
+</body></html>

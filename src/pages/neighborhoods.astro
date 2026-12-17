@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/neighborhoods.css'; import Hero from '../components/Hero.astro'; import Thumb from '../components/Thumb.astro';
+import pages from '../data/pages.json'; import all from '../data/neighborhoods.json'; import { plain, clip } from '../lib/media';
+const hero = pages.neighborhoods.hero;
+const groups = [
+  ['chicago', 'CHICAGO', 'Chicago Neighborhoods', 'Explore historic greystones, quiet residential streets, lively city blocks, and homes along the lakefront.', 'pt-md-0 pt-4'],
+  ['north-shore', 'North Shore', 'North Shore Communities', 'Lakefront living, beautiful homes and exceptional communities, each with its own character and charm.', 'communities-section'],
+].map(([id, label, title, text, cls]) => ({ label, title, text, cls, items: (all as any[]).filter((n) => n.group === id).sort((a, b) => a.order - b.order) }));
+---
+<Base bodyClass="page-id-404 page-template-tbl-neighborhood" title="Chicago & North Shore Neighborhoods" description={clip(plain(hero.description))} image={hero.image}><main class="site-main">
+  <Hero hero={hero} />
+  <section class="local-section section-gap"><div class="container"><div class="local-content text-center"><h2 class="main-title"><span>Local Insight. </span>Over 20 Years of Experience.</h2><p>I’ve spent more than 20 years helping buyers and sellers across Chicago and the North Shore. I share what I’ve learned about the homes, streets, and local markets that make each community distinct.</p></div></div></section>
+  {groups.map((g) => <section class:list={['neighborhood-section section-gap', g.cls]}><div class="container">
+    <div class="neighborhood-content text-center"><span class="sm-title">{g.label}</span><h2 class="main-title mt-3">{g.title}</h2><p>{g.text}</p></div>
+    <div class="row">{g.items.map((n) => <div class="col-lg-4 col-md-6 col-12 neighborhood-col"><div class="neighborhood-section__card">
+      <div class="neighborhood-section__image-wrap"><Thumb src={n.image} alt={n.title} href={`/${n.slug}/`} sizes="(max-width:767px) 100vw, 420px" />{g.label === "CHICAGO" && <h3 class="neighborhood-inner-content">{n.title}</h3>}</div>
+      <div class="neighborhood-section__content">{g.label !== "CHICAGO" && <h3 class="neighborhood-title">{n.title}</h3>}<p>{n.blurb}</p><div><a href={`/${n.slug}/`} class="btn btn-secondary mt-5">Explore {n.title}</a></div></div>
+    </div></div>)}</div>
+  </div></section>)}
+</main></Base>

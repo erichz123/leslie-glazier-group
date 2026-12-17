@@ -1,0 +1,98 @@
+[
+ {
+  "id": 110,
+  "slug": "buying",
+  "name": "Buying",
+  "count": 22
+ },
+ {
+  "id": 45,
+  "slug": "chicago",
+  "name": "Chicago",
+  "count": 59
+ },
+ {
+  "id": 129,
+  "slug": "chicago-events",
+  "name": "Chicago Events",
+  "count": 6
+ },
+ {
+  "id": 127,
+  "slug": "chicago-home-living",
+  "name": "Chicago Home Living",
+  "count": 20
+ },
+ {
+  "id": 133,
+  "slug": "chicago-neighborhoods",
+  "name": "Chicago Neighborhoods",
+  "count": 5
+ },
+ {
+  "id": 130,
+  "slug": "chicago-places",
+  "name": "Chicago Places",
+  "count": 5
+ },
+ {
+  "id": 134,
+  "slug": "chicago-river-north",
+  "name": "Chicago River North",
+  "count": 1
+ },
+ {
+  "id": 113,
+  "slug": "divorce",
+  "name": "Divorce",
+  "count": 11
+ },
+ {
+  "id": 131,
+  "slug": "downtown-chicago-living",
+  "name": "Downtown Chicago Living",
+  "count": 6
+ },
+ {
+  "id": 114,
+  "slug": "home-tips",
+  "name": "Home Tips",
+  "count": 21
+ },
+ {
+  "id": 46,
+  "slug": "north-shore",
+  "name": "North Shore",
+  "count": 8
+ },
+ {
+  "id": 132,
+  "slug": "real-estate-management",
+  "name": "real estate management",
+  "count": 4
+ },
+ {
+  "id": 111,
+  "slug": "renting",
+  "name": "Renting",
+  "count": 3
+ },
+ {
+  "id": 112,
+  "slug": "selling",
+  "name": "Selling",
+  "count": 22
+ },
+ {
+  "id": 1,
+  "slug": "uncategorized",
+  "name": "Uncategorized",
+  "count": 13
+ },
+ {
+  "id": 126,
+  "slug": "windy-city-wednesday",
+  "name": "Windy City Wednesday",
+  "count": 10
+ }
+]

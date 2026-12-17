@@ -1,0 +1,6 @@
+---
+import terms from '../../data/categories.json'; import posts from '../../data/posts.json'; import Archive from '../../components/Archive.astro';
+export function getStaticPaths() { return terms.map((t) => ({ params: { slug: t.slug }, props: { t, list: posts.filter((p) => (p.categories as number[]).includes(t.id)) } })).filter((x) => x.props.list.length); }
+const { t, list } = Astro.props;
+---
+<Archive name={t.name} posts={list} />

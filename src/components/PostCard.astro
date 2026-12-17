@@ -1,0 +1,10 @@
+---
+import Thumb from './Thumb.astro';
+const { post, excerpt = false, col = 'col-lg-4 col-md-6 col-12', ...rest } = Astro.props;
+const href = `/${post.slug}/`;
+---
+<div class={col} {...rest}><div class="blog-card">
+  <Thumb src={post.image} alt={post.title} href={href} sizes="(max-width:767px) 100vw, 420px" />
+  <div class="blog-content"><div><a href={href} class="blog-title">{post.title}</a>{excerpt && <div class="blog-description"><p>{post.excerpt}</p></div>}</div>
+  <a href={href} class="btn btn-secondary" aria-label={`Read more: ${post.title}`}>Read More</a></div>
+</div></div>

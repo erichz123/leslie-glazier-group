@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/buy.css'; import Hero from '../components/Hero.astro'; import Strategy from '../components/Strategy.astro'; import Pricing from '../components/Pricing.astro'; import Presentation from '../components/Presentation.astro'; import Faq from '../components/Faq.astro'; import Stories from '../components/Stories.astro';
+import pages from '../data/pages.json'; import { plain, clip } from '../lib/media';
+const d = pages.buyers;
+---
+<Base bodyClass="page-id-257 page-template-tbl-buy" title="Buying a Home in Chicago & the North Shore" description={clip(plain(d.hero.description))} image={d.hero.image}><main>
+  <Hero hero={d.hero} />{d.strategy.map((s) => <Strategy items={s} />)}<Pricing data={d.pricing} /><Presentation data={d.presentation} /><Faq data={d.faq} />
+  <Stories items={d.stories} label={d.storiesHead[0]} title={d.storiesHead[1]} />
+</main></Base>

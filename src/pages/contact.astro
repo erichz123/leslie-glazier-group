@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/contact.css'; import Hero from '../components/Hero.astro'; import Icon from '../components/Icon.astro'; import Img from '../components/Img.astro';
+import pages from '../data/pages.json'; import { site, telHref } from '../lib/site';
+const d = pages.contact;
+const fields = [['firstname', 'First Name', 'text', 'given-name'], ['last_name', 'Last Name', 'text', 'family-name'], ['email', 'Email', 'email', 'email'], ['phone', 'Phone', 'tel', 'tel']];
+const consent = d.consent.replace(/\s*Privacy Policy\*?\s*$/, '');
+const social = [['instagram', 'i-contact-instagram'], ['facebook', 'i-contact-facebook'], ['youtube', 'i-contact-youtube'], ['linkedin', 'i-contact-linkdin']] as const;
+---
+<Base bodyClass="page-id-8963 page-template-tbl-contact" title="Contact Leslie Glazier" description={`Talk to Leslie Glazier about buying or selling in Chicago and the North Shore. Call or text ${site.phone}.`} image={d.hero.image}><main>
+  <Hero hero={d.hero} />
+  <div class="lgg-contact"><section class="lgg-main"><div class="container lgg-grid">
+    <div class="lgg-card"><h2 class="lgg-card__title">Send a message</h2>
+      <form id="contact-form" method="post" action={site.formEndpoint || undefined} data-email={site.email}>
+        {[fields.slice(0, 2), fields.slice(2)].map((row) => <div class="lgg-row">{row.map(([n, l, t, ac]) => <div class="lgg-field"><label for={n}>{l} *</label><input id={n} name={n} type={t} autocomplete={ac as any} maxlength="400" required /></div>)}</div>)}
+        <div class="lgg-field"><label for="message">Comments, Questions? *</label><textarea id="message" name="message" rows="10" maxlength="2000" required></textarea></div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+        <label class="lgg-consent"><input type="checkbox" name="consent" value="yes" required /><span>{consent} {site.privacyUrl && <a href={site.privacyUrl}>Privacy Policy</a>}</span></label>
+        <button type="submit" class="btn btn-secondary">Submit</button><p class="form-status" role="status"></p>
+      </form></div>
+    <aside class="lgg-info"><h2 class="lgg-info__title">{site.name}</h2>
+      <div class="lgg-info__item"><h3>Email Us</h3><a href={`mailto:${site.email}`}>{site.email}</a></div>
+      <div class="lgg-info__item"><h3>Call / Text Us</h3><a href={telHref}>{site.phone}</a></div>
+      <div class="lgg-info__item"><h3>Follow</h3><ul class="lgg-social">{social.map(([k, i]) => <li><a href={site.social[k]} aria-label={k} target="_blank" rel="noopener"><span class="icon"><Icon name={i} /></span></a></li>)}</ul></div>
+      <Img class="lgg-info__logo" src="2026/11/at-properties-residential-250xAUTO.fit_.png" alt="@properties" /></aside>
+  </div></section>
+  <section class="lgg-map"><iframe src={d.map} title="Map of the Lincoln Park office" width="600" height="450" style="border:0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></section></div>
+</main></Base>
+<script>
+  const f = document.getElementById('contact-form') as HTMLFormElement, s = f.querySelector('.form-status')!, b = f.querySelector('button')!;
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); const d = new FormData(f); const url = f.getAttribute('action');
+    if (!url) { // no endpoint configured: hand over to the visitor's own mail app rather than dropping the message
+      const body = `${d.get('message')}\n\n${d.get('firstname')} ${d.get('last_name')}\n${d.get('email')}\n${d.get('phone')}\nMarketing consent: yes`;
+      location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('Website inquiry')}&body=${encodeURIComponent(body)}`;
+      s.textContent = `Your email app should open with this message. If it does not, please write to ${f.dataset.email}.`; return;
+    }
+    b.disabled = true; s.textContent = 'Sending…';
+    try { const r = await fetch(url, { method: 'POST', body: d, headers: { Accept: 'application/json' } }); if (!r.ok) throw 0; f.reset(); s.textContent = 'Thank you. Your message has been sent.'; }
+    catch { s.textContent = `Sorry, that did not go through. Please email ${f.dataset.email} or call.`; } finally { b.disabled = false; }
+  });
+</script>

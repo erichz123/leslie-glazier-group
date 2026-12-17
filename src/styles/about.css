@@ -1,0 +1,233 @@
+/* =========================================
+   1. MARKETING / INTRODUCTION
+   ========================================= */
+
+.about.marketing-section .content-top .main-title{
+    max-width: 700px;
+    margin: 0 auto;
+}
+.pricing-inner-section {
+	background-color: #BECCCC;
+}
+
+
+.about.marketing-section .main-title {
+    display: block;
+    margin-bottom: 30px !important;
+}
+
+.about.marketing-section .content-top p {
+    max-width: 900px;
+    margin: 0 auto 16px;
+}
+
+.about.marketing-section .content-top p:last-child {
+    margin-bottom: 0;
+}
+.page-template-tbl-about .pricing-inner-section .thumbnail-container{
+	padding-bottom: 86%;
+}
+
+/* =========================================
+   2. ADDITIONAL EXPERTISE
+   ========================================= */
+
+.about.strategy-section {
+    background: linear-gradient(90deg, #BECCCC 0%, #FFFFFF 100%);
+}
+
+.about.strategy-section .strategy-item {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.about.strategy-section .strategy-item .row {
+    background: var(--WhiteColor);
+    align-items: center;
+}
+
+.about.strategy-section .content-col {
+    padding: 55px 65px;
+}
+
+.about.strategy-section .main-title {
+    color: var(--TertiaryColor);
+    margin-bottom: 22px;
+}
+
+.about.strategy-section .strategy-description p {
+    color: var(--BodyColor);
+    max-width: 560px;
+}
+
+.about.strategy-section .img-col {
+    padding: 35px;
+}
+
+.about.strategy-section .thumbnail-container {
+    overflow: hidden;
+}
+
+.about.strategy-section .thumbnail img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    transition: transform .5s ease;
+}
+
+.about.strategy-section .strategy-image:hover img {
+    transform: scale(1.035);
+}
+
+
+/* =========================================
+   3. REAL ESTATE STATISTICS
+   ========================================= */
+
+.about.real-estate-section {
+	overflow: hidden;
+	padding: 100px 0;
+}
+.about.real-estate-section::before {
+	display: none;
+}
+
+.about.real-estate-section .counter {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.about.real-estate-section .counter .box:first-child {
+    border-left: none;
+}
+
+.about.real-estate-section .counter .num {
+    margin-bottom: 12px;
+}
+
+.about.real-estate-section .counter .text p {
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* =========================================
+   5. FOOTNOTE
+   ========================================= */
+
+.footnot-section {
+    padding: 25px 0;
+    color: var(--BlackColor);
+}
+.footnot-section p {
+	font-size: 14px;
+    font-style: italic;
+}
+
+.about.real-estate-section .content {
+	margin: 0;
+}
+
+/* =========================================
+   6. TABLET RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1599.98px) {
+	.about.real-estate-section {
+        padding: 80px 0;
+    }
+}
+
+@media (max-width: 1399.98px) {
+	.about.real-estate-section {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .about.strategy-section .content-col {
+        padding: 30px;
+    }
+
+	.about.strategy-section .strategy-description p {
+		max-width: 100%;
+	}
+	
+    .about.strategy-section .img-col {
+        padding: 30px;
+		padding-top: 0;
+    }
+	
+	.about.strategy-section .thumbnail-container {
+		padding-bottom: 50%;
+	}
+
+    .about.real-estate-section {
+        padding: 40px 0;
+    }
+
+    .about.real-estate-section .counter {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+    }
+   .page-template-tbl-about .pricing-inner-content{
+	margin-top:30px;
+}
+}
+
+
+/* =========================================
+   7. MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 767px) {
+	.about.strategy-section {
+		margin: 0 !important;
+	}
+}
+
+@media (max-width: 575px) {
+
+    .about.marketing-section .main-title {
+        margin-bottom: 18px !important;
+    }
+
+    .about.strategy-section .content-col {
+        padding: 30px 25px 15px;
+		text-align: center!important;
+    }
+
+    .about.strategy-section .main-title {
+        margin-bottom: 15px;
+    }
+
+
+    .about.strategy-section .img-col {
+        padding: 0 25px 30px;
+    }
+
+    .about.real-estate-section .counter {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .about.real-estate-section .counter .box {
+        padding: 12px 12px;
+    }
+
+    .about.real-estate-section .counter .num {
+        margin-bottom: 8px;
+    }
+
+    .about.real-estate-section .counter .text p {
+        font-size: 16px;
+    }
+
+	.about.strategy-section .thumbnail-container {
+		padding-bottom: 100%;
+	}
+}

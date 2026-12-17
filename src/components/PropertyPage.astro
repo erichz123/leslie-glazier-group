@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro'; import Img from './Img.astro'; import { rich, plain, clip, mediaUrl, factsOf } from '../lib/media';
+const { item: p } = Astro.props; const facts = factsOf(p).filter(Boolean); const photos = p.gallery.length ? p.gallery : p.image ? [p.image] : [];
+---
+<Base bodyClass="single-properties" title={p.title} description={clip([p.status, ...facts, plain(p.description)].filter(Boolean).join(' · '))} image={p.image ?? p.gallery[0]}><main>
+  <section class="property-info-section section-gap"><div class="container">
+    <div class="row align-items-center property-info-section__header"><div class="col-lg-9"><h1 class="main-title">{p.title}</h1></div><div class="col-lg-3"><div class="property-info-section__price-wrap"><div class="property-info-section__price ff-secondary">{p.price || p.status}</div></div></div></div>
+    {facts.length > 0 && <div class="row g-0 property-info-section__details">{facts.map((f: string) => <div class={facts.length > 2 ? "col-6 col-md-4" : facts.length === 2 ? "col-6" : "col-12"}><div class="property-info-section__detail">{f}</div></div>)}</div>}
+  </div></section>
+  {photos.length > 0 && <section class="property-gallery-section section-gap pt-xl-0 pt-4"><div class="container"><div class="property-gallery-section__grid">{photos.map((g: string, i: number) => <div class="property-gallery-section__item"><a href={mediaUrl(g)} class="property-gallery-section__link" data-lightbox="gallery"><div class="property-gallery-section__image-wrap"><div class="thumbnail-container object-fit"><div class="thumbnail"><Img src={g} alt={`${p.title}, photo ${i + 1}`} class="property-gallery-section__image" eager={i === 0} /></div></div></div></a></div>)}</div></div></section>}
+  {p.description && <section class="about-home-section section-gap pt-xl-0 pt-4"><div class="container"><div class="content"><h2 class="sm-title">{p.label || 'About this home'}</h2><div class="text mt-4" set:html={rich(p.description)} /></div></div></section>}
+  {p.floorPlans.length > 0 && <section class="property-amenities-section section-gap pt-xl-0 pt-4 mb-xl-0 mb-4"><div class="container"><div class="row">{p.floorPlans.map((f: string) => <div class="col-lg-6"><a href={mediaUrl(f)} data-lightbox="plans"><div class="property-amenities-section__image-wrap"><div class="thumbnail-container object-fit"><div class="thumbnail"><Img src={f} alt={`${p.title} floor plan`} class="property-amenities-section__image" /></div></div></div></a></div>)}</div></div></section>}
+</main></Base>

@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro'; import Btn from '../components/Btn.astro'; import Hero from '../components/Hero.astro'; import pages from '../data/pages.json';
+---
+<Base title="Page not found" noindex><main><Hero hero={{ image: pages.contact.hero.image, lines: [{ kind: 'main', text: 'Page not found' }], description: '' }} /><section class="section-gap text-center"><div class="container"><p class="mb-4">That page has moved or no longer exists.</p><Btn href="/">Back to the homepage</Btn></div></section></main></Base>

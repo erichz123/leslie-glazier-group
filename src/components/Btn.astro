@@ -1,0 +1,7 @@
+---
+import Icon from './Icon.astro';
+import { site } from '../lib/site';
+const { href, kind = 'secondary', icon, class: cls } = Astro.props;
+const to = !href || href === '#' ? site.inquiryUrl : href;
+---
+<a href={to} class:list={['btn', `btn-${kind}`, cls]}><slot />{icon && <span class="icon"><Icon name={icon} /></span>}</a>

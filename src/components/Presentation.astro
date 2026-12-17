@@ -1,0 +1,18 @@
+---
+import Thumb from './Thumb.astro'; import Btn from './Btn.astro'; import { rich } from '../lib/media';
+const { data } = Astro.props;
+---
+<section class="presentation-section section-gap mt-md-0 mt-4"><div class="container">
+  <div class="row"><div class="col-12 text-center">
+    {data.label && <span class="sm-title">{data.label}</span>}
+    <h2 class="main-title">{data.title}</h2>
+    {data.description && <div class="resources-description" set:html={rich(data.description)} />}
+  </div></div>
+  <div class="row gy-4 gy-lg-0" data-aos="fade-up">
+    {data.cards.map((c: any) => <div class="col-lg-4 col-md-6 col-12"><div class="presentation-card">
+      <Thumb src={c.image} alt={c.title} />
+      <div class="presentation-content"><div><h3 class="presentation-title">{c.title}</h3><div class="presentation-description" set:html={rich(c.html)} /></div>
+      {c.button && <Btn href={c.button.href}>{c.button.text}</Btn>}</div>
+    </div></div>)}
+  </div>
+</div></section>

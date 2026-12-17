@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro'; import Img from './Img.astro'; import posts from '../data/posts.json'; import cats from '../data/categories.json'; import { rich, mediaUrl, clip } from '../lib/media'; import { site } from '../lib/site';
+const { item: post } = Astro.props;
+const fmt = (d: string) => new Date(d + 'Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const used = new Set(posts.flatMap((p) => p.categories as number[]));
+const shown = cats.filter((c) => used.has(c.id) && c.slug !== 'uncategorized');
+const mine = shown.filter((c) => post.categories.includes(c.id));
+const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, datePublished: post.date, dateModified: post.modified, author: { '@type': 'Person', name: 'Leslie Glazier' }, image: post.image ? site.url + mediaUrl(post.image) : undefined, mainEntityOfPage: `${site.url}/${post.slug}/` };
+const at = posts.findIndex((x) => x.slug === post.slug), prev = posts[at - 1], next = posts[at + 1];
+const videoFirst = /^\s*(<(p|figure)>\s*)?<iframe/.test(post.html);
+---
+<Base bodyClass="single-post" title={post.title} description={clip(post.excerpt)} image={post.image} type="article" ld={ld}>
+<main class="site-main blog-details section-gap"><div class="container"><div class="blog-details-main">
+  <div><article><header class="entry-header"><h1 class="entry-title">{post.title}</h1><div class="entry-meta"><span class="posted-on">Posted on <time datetime={post.date}>{fmt(post.date)}</time></span><span class="byline"> by Leslie Glazier</span></div></header>
+    {post.image && !videoFirst && <div class="post-thumbnail"><Img src={post.image} alt="" sizes="(max-width:991px) 100vw, 850px" eager /></div>}
+    <div class="entry-content" set:html={rich(post.html)} />
+    {mine.length > 0 && <footer class="entry-footer"><span class="cat-links">Posted in {mine.map((c, i) => <>{i > 0 && ', '}<a href={`/category/${c.slug}/`}>{c.name}</a></>)}</span></footer>}
+  </article>
+    <nav class="post-nav" aria-label="More articles">{prev && <a href={`/${prev.slug}/`}><strong>Previous:</strong> {prev.title}</a>}{next && <a href={`/${next.slug}/`}><strong>Next:</strong> {next.title}</a>}</nav></div>
+  <aside class="single-right">
+    <div class="wp-block-group"><form action="/blog/" role="search"><h2 class="wp-block-heading"><label for="q">Search</label></h2><div class="wp-block-search__inside-wrapper"><input class="wp-block-search__input" id="q" name="q" type="search" required /><button class="wp-block-search__button">Search</button></div></form></div>
+    <div class="wp-block-group"><h2 class="wp-block-heading">Recent Posts</h2><ul class="wp-block-latest-posts wp-block-latest-posts__list">{posts.slice(0, 5).map((p) => <li><a href={`/${p.slug}/`}>{p.title}</a></li>)}</ul></div>
+    <div class="wp-block-group"><h2 class="wp-block-heading">Categories</h2><ul class="wp-block-categories">{shown.map((c) => <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>)}</ul></div>
+  </aside>
+</div></div></main></Base>

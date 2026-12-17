@@ -1,0 +1,12 @@
+---
+// Posts, properties and neighborhoods all live at the site root, exactly as on the original
+import posts from '../data/posts.json'; import properties from '../data/properties.json'; import hoods from '../data/neighborhoods.json';
+import Post from '../components/PostPage.astro'; import Property from '../components/PropertyPage.astro'; import Hood from '../components/HoodPage.astro';
+export function getStaticPaths() {
+  const make = (kind: string, list: any[]) => list.map((item) => ({ params: { slug: item.slug }, props: { kind, item } }));
+  return [...make('post', posts), ...make('property', properties), ...make('hood', hoods)];
+}
+const { kind, item } = Astro.props as any;
+const Page = { post: Post, property: Property, hood: Hood }[kind as 'post'];
+---
+<Page item={item} />

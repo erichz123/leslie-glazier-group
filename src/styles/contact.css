@@ -1,0 +1,340 @@
+  .lgg-contact {
+    color: #4B5261;
+    line-height: 1.6;
+    box-sizing: border-box
+  }
+
+
+
+
+  /* ---------- Hero ---------- */
+  .lgg-hero {
+    position: relative;
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+    background: #56656B none center/cover no-repeat;
+  }
+
+  .lgg-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .5)
+  }
+
+  .lgg-hero__inner {
+    position: relative;
+    max-width: 760px;
+    padding: 72px 24px
+  }
+
+  .lgg-hero__kicker {
+    margin: 0 0 12px;
+    font-size: 14px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    opacity: .9
+  }
+
+  .lgg-hero__title {
+    margin: 0 0 16px;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #FFFFFF
+  }
+
+  .lgg-hero__text {
+    margin: 0;
+    font-size: 18px;
+    opacity: .95
+  }
+.page-template-tbl-contact ol li+li, .page-template-tbl-contact ul li+li {
+    margin-top: 0;
+}
+.lgg-info .lgg-social svg {
+    width: 20px;
+	height: 20px;
+}
+  /* ---------- Main layout ---------- */
+  .lgg-main {
+    padding: 72px 0
+  }
+
+  .lgg-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 56px;
+    align-items: start
+  }
+
+  /* ---------- Form card ---------- */
+  .lgg-card {
+    background: #FFFFFF;
+    padding: 44px;
+    border: 1px solid #BECCCD;
+    border-top: 4px solid #9BA89B
+  }
+
+  .lgg-card__title {
+    margin: 0 0 28px;
+    font-size: 30px;
+    font-weight: 400;
+    color: #4B5261
+  }
+
+  .lgg-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px
+  }
+
+  .lgg-field {
+    margin-bottom: 22px
+  }
+
+  .lgg-field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #83766E
+  }
+
+  .lgg-field input,
+  .lgg-field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font: inherit;
+    color: #4B5261;
+    background: #EDE6DD;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #56656B;
+    border-radius: 0;
+    outline: none;
+    transition: border-color .2s, background .2s;
+  }
+
+  .lgg-field textarea {
+    resize: vertical;
+    min-height: 130px
+  }
+
+  .lgg-field input:focus,
+  .lgg-field textarea:focus {
+    background: #FFFFFF;
+    border-color: #56656B
+  }
+
+  .lgg-captcha {
+    margin: 4px 0 16px
+  }
+
+  .lgg-consent {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #4B5261;
+    cursor: pointer
+  }
+
+  .lgg-consent input {
+    margin-top: 3px;
+    flex: none;
+    accent-color: #56656B
+  }
+
+  .lgg-consent a {
+    color: #56656B;
+    text-decoration: underline
+  }
+
+  .lgg-btn {
+    display: inline-block;
+    padding: 14px 40px;
+    font: inherit;
+    font-size: 15px;
+    letter-spacing: .06em;
+    color: #FFFFFF;
+    background: #56656B;
+    border: 1px solid #56656B;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background .2s, border-color .2s;
+  }
+
+  .lgg-btn:hover {
+    background: #83766E;
+    border-color: #83766E
+  }
+
+  .lgg-btn:focus-visible,
+  .lgg-contact a:focus-visible {
+    outline: 2px solid #56656B;
+    outline-offset: 3px
+  }
+
+  /* ---------- Info column ---------- */
+  .lgg-info {
+    padding-top: 12px
+  }
+
+  .lgg-info__title {
+    margin: 0 0 28px;
+    font-size: 30px;
+    font-weight: 400;
+    color: #4B5261
+  }
+
+  .lgg-info__item {
+    margin-bottom: 24px
+  }
+
+  .lgg-info__item h3,
+  .lgg-office h3 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #4B5261
+  }
+
+  .lgg-info a {
+    color: #56656B;
+    text-decoration: none
+  }
+
+  .lgg-info a:hover {
+    text-decoration: underline
+  }
+
+  .lgg-social {
+    display: flex;
+    gap: 14px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none
+  }
+
+  .lgg-social a {
+    display: flex;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #BECCCD;
+    border-radius: 50%;
+    transition: background .2s, border-color .2s
+  }
+
+
+
+  .lgg-social svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+/*     stroke: #56656B;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round */
+  }
+
+  .lgg-social .fill {
+    fill: #56656B;
+    stroke: none
+  }
+
+  .lgg-social .dot {
+    fill: #56656B;
+    stroke: none
+  }
+
+/*   .lgg-social a:hover svg {
+    stroke: #FFFFFF
+  }
+
+  .lgg-social a:hover .fill,
+  .lgg-social a:hover .dot {
+    fill: #FFFFFF
+  } */
+
+  .lgg-info__logo {
+    display: block;
+    max-width: 190px;
+    height: auto;
+    margin: 8px 0 0px;
+  }
+
+  .lgg-offices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    padding-top: 28px;
+    border-top: 1px solid #BECCCD
+  }
+
+  .lgg-office p {
+    margin: 0;
+    color: #4B5261;
+    font-size: 16px
+  }
+
+  /* ---------- Map ---------- */
+  .lgg-map {
+    height: 420px;
+    background: #BECCCD
+  }
+
+  .lgg-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:960px) {
+    .lgg-grid {
+      grid-template-columns: 1fr;
+      gap: 40px
+    }
+
+    .lgg-main {
+      padding: 48px 0
+    }
+  }
+
+  @media (max-width:560px) {
+    .lgg-card {
+      padding: 28px 20px
+    }
+
+    .lgg-row {
+      grid-template-columns: 1fr;
+      gap: 0
+    }
+
+    .lgg-offices {
+      grid-template-columns: 1fr
+    }
+
+  
+
+    .lgg-map {
+      height: 320px
+    }
+
+    .lgg-btn {
+      width: 100%
+    }
+  }
+
+  @media (prefers-reduced-motion:reduce) {
+    .lgg-contact * {
+      transition: none !important
+    }
+  }

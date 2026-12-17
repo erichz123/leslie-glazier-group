@@ -1,0 +1,22 @@
+---
+import Img from './Img.astro'; import Icon from './Icon.astro'; import { rich } from '../lib/media';
+const { items, label = 'Client Stories', title = 'In Their Own Words' } = Astro.props;
+---
+<section class="client-stories section-gap pb-0 mb-md-0 mb-4"><div class="container">
+  <div class="client-top"><span class="sm-title">{label}</span><h2 class="main-title">{title}</h2></div>
+  <div data-aos="fade-up"><div class="client-stories__slider swiper"><div class="client-stories__wrapper swiper-wrapper">
+    {items.map((s: any) => <div class="client-stories__slide swiper-slide"><div class:list={['client-stories__card', s.video && 'client-stories__card--video']}><div class="client-stories__content">
+      {s.video ? <div class="thumbnail-container object-fit img-shine"><div class="thumbnail"><Img src={s.image} alt="Client testimonial video" class="client-stories__video-image" /></div></div>
+        : <div class="client-stories__quote" set:html={rich(s.html)} />}
+      <div class="client-stories__author"><div class="client-author-main">{!s.video && <><span class="client-stories__author-icon"><Img src="2026/09/client1.webp" /></span><span class="client-stories__author-name">{s.name}</span></>}</div>
+        {s.video && <a href={s.video} class="client-stories__video-button" data-lightbox="video" data-type="iframe"><span class="icon"><Icon name="i-play" /></span><span class="client-stories__video-text">Video</span></a>}</div>
+    </div></div></div>)}
+  </div><div class="client-stories__pagination swiper-pagination"></div></div></div>
+</div></section>
+<script>
+  import Swiper from 'swiper'; import { Pagination, Autoplay, A11y } from 'swiper/modules';
+  import 'swiper/css'; import 'swiper/css/pagination';
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  new Swiper('.client-stories__slider', { modules: [Pagination, Autoplay, A11y], loop: true, speed: 700, autoplay: still ? false : { delay: 3000, pauseOnMouseEnter: true },
+    pagination: { el: '.client-stories__pagination', clickable: true }, breakpoints: { 0: { slidesPerView: 1, spaceBetween: 15 }, 576: { slidesPerView: 2, spaceBetween: 15 }, 1200: { slidesPerView: 3, spaceBetween: 30 } } });
+</script>

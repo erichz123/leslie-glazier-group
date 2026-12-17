@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/blog.css'; import Hero from '../components/Hero.astro'; import Icon from '../components/Icon.astro'; import PostCard from '../components/PostCard.astro';
+import pages from '../data/pages.json'; import posts from '../data/posts.json';
+---
+<Base bodyClass="page-id-358" title="Chicago Real Estate Blog" description="Chicago and North Shore real estate advice, market insight and local guides from Leslie Glazier." image={pages.blog.hero.image}><main>
+  <Hero hero={pages.blog.hero} />
+  <section class="blog-section section-gap"><div class="container">
+    <p id="search-note" class="text-center mb-5" role="status" hidden></p>
+    <div class="row gy-4" id="post-list">{posts.map((p, i) => <PostCard post={p} hidden={i >= 9} data-text={`${p.title} ${p.excerpt}`.toLowerCase()} />)}</div>
+    <div class="text-center mt-5"><button type="button" class="btn btn-secondary" data-load-more="post-list">Load More <span class="icon"><Icon name="i-btn-arrow" /></span></button></div>
+  </div></section>
+</main></Base>
+<script>
+  const q = new URLSearchParams(location.search).get('q')?.trim();
+  if (q) {
+    const words = q.toLowerCase().split(/\s+/); let n = 0;
+    document.querySelectorAll<HTMLElement>('#post-list > *').forEach((c) => { const hit = words.every((w) => c.dataset.text!.includes(w)); c.hidden = !hit; if (hit) n++; });
+    const note = document.getElementById('search-note')!; note.hidden = false; note.textContent = `${n} ${n === 1 ? 'article' : 'articles'} found for “${q}”`;
+    document.querySelector<HTMLElement>('[data-load-more]')!.parentElement!.hidden = true;
+  }
+</script>

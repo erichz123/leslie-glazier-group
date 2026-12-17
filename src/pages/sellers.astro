@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/sell.css'; import Hero from '../components/Hero.astro'; import Strategy from '../components/Strategy.astro'; import Pricing from '../components/Pricing.astro'; import Presentation from '../components/Presentation.astro'; import Faq from '../components/Faq.astro';
+import pages from '../data/pages.json'; import { plain, clip } from '../lib/media';
+const d = pages.sellers;
+---
+<Base bodyClass="page-id-324 page-template-tbl-sell" title="Sell Your Chicago or North Shore Home" description={clip(plain(d.hero.description))} image={d.hero.image}><main>
+  <Hero hero={d.hero} /><Strategy items={d.strategy[0]} />
+  <section class="marketing-section"><div class="container"><div class="content-top text-center"><h2 class="main-title mt-3 mb-3">{d.marketing.title}</h2><Fragment set:html={d.marketing.html.replace(/<p>/g, '<p class="lead">')} /></div></div></section>
+  <Presentation data={d.presentation} /><Strategy items={d.strategy[1]} /><Pricing data={d.pricing} /><Faq data={d.faq} />
+</main></Base>

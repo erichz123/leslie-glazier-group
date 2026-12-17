@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro'; import Btn from '../components/Btn.astro'; import Img from '../components/Img.astro'; import Thumb from '../components/Thumb.astro'; import Stories from '../components/Stories.astro'; import PostCard from '../components/PostCard.astro';
+import pages from '../data/pages.json'; import posts from '../data/posts.json'; import hoods from '../data/neighborhoods.json'; import { mediaUrl } from '../lib/media';
+const work = pages.home.work.map((s) => hoods.find((h) => h.slug === s)!).filter(Boolean);
+const latest = posts.slice(0, 4);
+const stats = [['Top 1%', 'Broker in Chicago'], ['20+ Years', 'In Chicago Real Estate'], ['$300M+', 'In Real Estate Transactions']];
+const paths = [
+  { title: 'Buy With Confidence', sub: 'Private, Coming Soon & On-Market Homes', cta: 'Explore Buying', href: '/buyers/', img: '2026/10/buy-1.webp', aos: 'fade-right' },
+  { title: 'Sell With Strategy', sub: 'Thoughtful Pricing, Preparation & Marketing', cta: 'Explore Selling', href: '/sellers/', img: '2026/10/old-mill-exterior.webp', aos: 'fade-left' },
+];
+---
+<Base bodyClass="page-id-6 page-template-tbl-home">
+<main>
+<section class="home-banner-section">
+  <video class="home-banner-section__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src={mediaUrl('2026/11/Leslie-Glazier-Group-Homepage.mp4')} type="video/mp4" /></video>
+  <div class="home-banner-section__overlay"></div>
+  <div class="container home-banner-section__container"><div class="row home-banner-section__row"><div class="col-12 home-banner-section__content">
+    <div class="top-title">TOP 1% CHICAGO-AREA BROKER</div>
+    <h1 class="middle-title">Chicago &amp; North Shore Luxury Real Estate</h1>
+    <div class="bottom-title">Experience That Moves You Forward.</div>
+    <div class="home-banner-section__description"><p>Buying or selling a home is a significant financial decision, and the beginning of a new chapter. Move forward with local insight, thoughtful strategy, and personal guidance.</p></div>
+    <div class="home-banner-section__buttons"><Btn kind="primary" class="fw-bold" href="/buyers/" icon="i-search">BUY WITH EXPERTISE</Btn><Btn kind="primary" class="fw-bold" href="/sellers/" icon="ib-phone">SELL WITH STRATEGY</Btn></div>
+  </div></div></div>
+</section>
+<section class="real-estate-section section-gap">
+  <div class="container"><div class="row"><div class="col-12" data-aos="fade-down">
+    <h2 class="main-title"><strong>Experience</strong> That Makes a Difference</h2>
+    <div class="counter">{stats.map(([n, t]) => <div class="box"><h4 class="num">{n}</h4><div class="text"><p>{t}</p></div></div>)}</div>
+  </div></div></div>
+  <div class="container-fluid px-0"><div class="row gx-0">
+    <div class="col-xl-4 col-12 d-xl-block d-grid img-wrap">
+      <div class="img-1"><Thumb class="img-shine img-slide img-left-slide" data-aos="fade-down" src="2026/10/homepage-18.jpg" alt="Leslie Glazier" /></div>
+      <div class="img-2 d-xl-none"><Thumb class="" src="2026/11/iStock-896563948.webp" alt="Chicago real estate" /></div>
+    </div>
+    <div class="col-xl-8 col-12"><div class="content">
+      <div class="img-2 d-xl-block d-none img-slide" data-aos="fade-down"><Thumb src="2026/11/iStock-896563948.webp" alt="Chicago real estate" /></div>
+      <div class="content-top"><span class="sm-title">Meet Leslie</span><h2 class="main-title"><strong>Real Estate</strong> Is Personal</h2><span class="sm-title">Your Strategy Should Be Too.</span></div>
+      <div class="text"><p>Every client, property, and move is different. Leslie takes the time to understand what matters most to you, combining local market knowledge, thoughtful advice, and personal attention to help you make informed decisions.<br />Whether you’re buying, selling, or navigating a more complex transition, you’ll have an experienced advisor personally guiding you from the first conversation through closing.</p></div>
+      <div class="bottom-line">"We listen. We work for you. It’s not about us, it’s about your next chapter."</div>
+    </div></div>
+  </div></div>
+</section>
+<section class="buy-sell-section section-gap"><div class="container">
+  <div class="buy-sell-section__heading"><span class="sm-title">Buy &amp; Sell</span><h2 class="main-title mt-md-4 mt-3">Two Paths. One Advisor.</h2><p>Whether you’re looking for the right property or preparing to sell, your strategy should reflect your goals, timing, and the realities of the market.</p></div>
+  <div class="row g-xl-5 g-4">{paths.map((p) => <div class="col-md-6" data-aos={p.aos}><div class="buy-sell-section__card img-shine"><Thumb class="" src={p.img} alt="" /><div class="buy-sell-section__overlay"></div>
+    <div class="buy-sell-section__content"><h2 class="text-white buy-title main-title">{p.title}</h2><div class="buy-sell-section__label d-block"><p>{p.sub}</p></div><div class="request-main-btn mt-4"><Btn kind="primary" href={p.href} icon="i-btn-arrow">{p.cta}</Btn></div></div></div></div>)}</div>
+  <div class="home-cta"><div class="row"><div class="col-12"><div class="home-cta-content text-center"><h2 class="main-title text-white mt-3">Your Next Home May Not Be Publicly Listed</h2><p class="text-white">Explore private and coming-soon opportunities in Chicago and the North Shore.</p></div><div class="home-section__buttons d-flex justify-content-center"><Btn kind="primary" class="fw-bold">Request Exclusive Private Listings</Btn></div></div></div></div>
+  <div class="row mt-4 pt-3"><div class="col-12"><p><strong>REAL ESTATE SERVICES</strong><br />Buyer’s Agent | First-Time Homebuyers | Listing Agent | Home Valuation | Luxury Homes | Private Listings | Chicago &amp; North Shore Relocation | Divorce Real Estate | Downsizing &amp; Senior Moves</p></div></div>
+</div></section>
+<section class="where-work section-gap pb-0 my-md-0 my-4" style={`background-image:url('${mediaUrl('2026/09/where-work-bg.webp')}')`}><div class="container"><div class="row"><div class="col-12">
+  <div class="work-top"><h2 class="main-title">Explore Chicago Neighborhoods and North Shore Communities</h2><div class="content"><p>Discover the neighborhoods and communities Leslie knows through more than 20 years of working throughout Chicago and the North Shore. Explore local real estate, neighborhood character, market insights, and the amenities that make each area distinctive.</p></div></div>
+  <div class="where-work-list" data-aos="fade-up">{work.map((h) => <div class="work-item img-shine overflow-hidden"><Thumb class="" src={h.image} alt={h.title} href={`/${h.slug}/`} sizes="400px" /><h3 class="where-work-title ff-gilda"><a href={`/${h.slug}/`}>{h.title}</a></h3></div>)}</div>
+  <div class="text-center mt-4 pt-1"><Btn kind="primary" href="/neighborhoods/" icon="i-btn-arrow">View All Communities</Btn></div>
+</div></div></div></section>
+<Stories items={pages.home.stories} />
+<section class="blog-section section-gap"><div class="container">
+  <div class="row"><div class="col-12 text-center"><span class="sm-title">Insights</span><h2 class="main-title">Press &amp; Recognition</h2><div class="blog-inner-content"><p>Chicago real estate broker Leslie Glazier has been featured in Crain’s Chicago Business, CS Modern Luxury, Real Producers, and other leading publications for her real estate expertise, market insights, and work throughout Chicago and the North Shore.</p></div></div></div>
+  <section class="leslie-marquee-section section-gap mt-md-0 mt-4" aria-label="Press"><div class="container"><div class="p-marquee leslie-marquee"><div class="p-marquee-in leslie-marquee-inner">
+    {[0, 1].map((dup) => pages.home.logos.map((l) => <div class="leslie-img" aria-hidden={dup ? 'true' : undefined}>{l.full ? <a href={mediaUrl(l.full)} data-lightbox="press" tabindex={dup ? -1 : undefined}><Img src={l.image} alt="Press feature" /></a> : <Img src={l.image} alt="" />}</div>))}
+  </div></div></div></section>
+  <div class="row gy-4" data-aos="fade-up">{latest.map((p) => <PostCard post={p} excerpt col="col-lg-3 col-md-6 col-12" />)}</div>
+</div></section>
+<section class="Beyond-section section-gap"><div class="container"><div class="Beyond-inner-content"><h2 class="main-title">Beyond Real Estate</h2><div class="beyond-description"><p>My personal homes and interiors have been featured in Chicago Places, Time Out Chicago, Playboy, Chicago Tribune, and Kitchen Lab Interiors website, as well as in a Devin Hester commercial, Lotto commercials, and Smith &amp; Noble’s custom window treatment magazine.</p></div><div class="insights-img"><div class="img-shine"><Img src="2026/12/Chicago-Real-Estate-Press-Collage-1.webp" alt="Collage of press features" sizes="100vw" /></div></div></div></div></section>
+</main>
+</Base>
+<style is:global>
+@media (prefers-reduced-motion:no-preference){.leslie-marquee-inner{animation:press 45s linear infinite}.leslie-marquee-inner:hover{animation-play-state:paused}}
+@keyframes press{to{transform:translateX(-50%)}}
+</style>

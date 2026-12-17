@@ -1,0 +1,207 @@
+.inner-banner {
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    color: var(--WhiteColor);
+    box-shadow: 0px 4px 34px 0px rgba(var(--BlackColorRGBA), 0.059);
+    padding: 183px 0 63px 0;
+    background-color: var(--TertiaryColor);
+}
+
+.inner-banner .main-title {
+    font-weight: var(--fw-400);
+    font-size: 92px;
+    margin-bottom: 20px;
+}
+
+
+.blog-inner-section .blog-row {
+    background: linear-gradient(90deg, #BECCCC 0%, #FFFFFF 100%);
+    padding: 92px 0 92px 60px;
+}
+
+.blog-inner-section .thumbnail-container {
+    padding-bottom: 76%;
+}
+
+.blog-inner-section .blog-inner-content .main-title {
+    margin: 23px 0 30px 0;
+}
+
+.blog-inner-section .blog-inner-content {
+    padding-left: 30px;
+}
+.blog-inner-section::after {
+    content: "";
+    position: absolute;
+    width: 1008px;
+    height: 462px;
+    top: 0;
+    left: 0;
+    background: url(/theme/real-estate-bg-1.webp);
+    background-size: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+@media(max-width:1199px){
+ .blog-inner-section::after {
+        width: 600px;
+        height: 250px;
+    }
+}
+@media(max-width:1024px) {
+    .blog-inner-section .blog-row {
+        padding: 42px 0 42px 30px;
+    }
+}
+
+@media(max-width:991px) {
+    .blog-inner-section .blog-inner-content {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+       
+}
+@media (max-width: 767px){
+     .blog-inner-section::after  {
+        width: 300px;
+        height: 150px;
+    }
+}
+@media (max-width: 575px) {
+    .blog-inner-section .blog-row {
+        padding: 42px 0 42px 0;
+    }
+       
+}
+
+
+
+/* blog start  */
+.blog-section{
+    background-color: #BECCCC;
+}
+.blog-section .blog-card {
+    background: var(--WhiteColor);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.5s ease;
+}
+.blog-section .blog-card:hover .img-shine::before{
+    animation: circle .75s;
+}
+
+
+.blog-section .blog-content {
+    padding: 30px;
+    flex-grow: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.blog-section .blog-content .blog-title {
+    font-size: var(--fs-h6);
+    font-weight: var(--fw-600);
+    line-height: 29px;
+    color: var(--BlackColor);
+    font-family: var(--ff-secondary);
+    display: block;
+    transition: all 0.5s ease;
+}
+
+.blog-section .blog-card:hover .blog-title {
+    color: var(--SecondaryColor);
+}
+
+.blog-section .blog-card .thumbnail-container {
+    padding-bottom: 62%;
+    overflow: hidden;
+}
+
+.blog-section .blog-card .thumbnail-container img {
+    transition: all 0.5s ease;
+}
+
+.blog-section .blog-card:hover .thumbnail-container img {
+    transform: scale(1.05);
+}
+
+.blog-section .blog-description {
+    margin-top: 15px;
+}
+
+.blog-section .blog-description p {
+    color: var(--TertiaryColor);
+    line-height: 24px;
+}
+
+.blog-section .blog-content .btn {
+    margin-top: 40px;
+    width: auto;
+    max-width: fit-content;
+}
+
+.blog-section .sm-title {
+    display: block;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 1199.98px) {
+    .blog-section .sm-title {
+        margin-bottom: 25px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .blog-section .sm-title {
+        margin-bottom: 15px;
+    }
+}
+
+@media(max-width:1199.98px) {
+    .blog-section .blog-content {
+        padding: 20px;
+    }
+
+    .blog-section .main-title {
+        margin-bottom: 50px;
+    }
+}
+
+@media(max-width:991.98px) {
+
+    .blog-section .main-title {
+        margin-bottom: 30px;
+    }
+}
+
+@media(max-width:767.98px) {
+    .blog-section .blog-card .thumbnail-container {
+        padding-bottom: 50%;
+    }
+
+    .blog-section .blog-content .blog-title {
+        font-size: 20px;
+        line-height: 24px;
+    }
+
+    .blog-section .blog-description p {
+        font-size: var(--fs-md);
+        line-height: 24px;
+    }
+
+    .blog-section .blog-description {
+        margin-top: 10px;
+    }
+
+    .blog-section .blog-content .btn {
+        margin-top: 15px;
+    }
+}
+
+/* blog end  */

@@ -1,0 +1,133 @@
+.local-section .local-content .main-title span {
+    color: var(--SecondaryColor);
+}
+
+.local-section .local-content p {
+    color: #56656B;
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.local-section::after {
+    content: "";
+    position: absolute;
+    width: 1008px;
+    height: 462px;
+    top: 0;
+    left: 0;
+    background: url(/theme/real-estate-bg-1.webp);
+    background-size: cover;
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+@media(max-width:991px) {
+    .local-section::after {
+        width: 600px;
+        height: 250px;
+    }
+}
+
+@media (max-width: 575px) {
+    .local-section::after {
+        width: 300px;
+        height: 150px;
+    }
+}
+
+
+
+
+/* Card */
+.neighborhood-section .neighborhood-section__card {
+    border: 1px solid #E7E2D5;
+    position: relative;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.neighborhood-section .neighborhood-inner-content {
+    position: absolute;
+    bottom: 20px;
+    left: 28px;
+    text-transform: uppercase;
+    color: var(--WhiteColor);
+}
+
+
+.neighborhood-section .neighborhood-section__content {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.neighborhood-section .neighborhood-section__image-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.neighborhood-section .neighborhood-section__card .thumbnail-container {
+    padding-bottom: 84%;
+}
+
+.neighborhood-col {
+    display: flex;
+}
+.neighborhood-section .neighborhood-section__image-wrap img{
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(28, 33, 41, 0.93) 98.03%);
+}
+
+@media(max-width:991px) {
+    .neighborhood-section .neighborhood-section__content {
+        padding: 22px;
+
+    }
+    .neighborhood-section .neighborhood-section__card{
+            margin-top: 30px;
+    }
+    .neighborhood-section .neighborhood-section__card .thumbnail-container{
+        padding-bottom: 55%;
+    }
+}
+
+
+
+.communities-section{
+    background-color: #BECCCC;
+}
+
+.neighborhood-section.communities-section .neighborhood-section__content{
+    background: var(--WhiteColor);
+    border: 1px solid #E7E2D5;
+       
+}
+
+.communities-section .neighborhood-title{
+color: var(--BlackColor);
+font-weight: var(--fw-600);
+}
+
+.neighborhood-section.communities-section .neighborhood-section__card{
+    border: 1px solid transparent;
+     margin-top: 35px;
+}
+
+
+@media(max-width:1024px) {
+.neighborhood-section.communities-section .neighborhood-section__content{
+    padding: 20px;
+}
+}
+
+.single-neighbourhoods .header-section {
+    background: var(--QuaternaryColor);
+    box-shadow: 0 0 10px rgba(var(--WhiteColorRGBA), .1);
+    padding: 20px 0;
+}

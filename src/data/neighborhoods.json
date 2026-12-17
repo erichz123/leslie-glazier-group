@@ -1,0 +1,515 @@
+[
+ {
+  "slug": "lincoln-park",
+  "title": "Lincoln Park",
+  "group": "chicago",
+  "order": 0,
+  "blurb": "Lincoln Park combines historic Chicago architecture, neighborhood shopping, and expansive lakefront green space. Homes range from vintage condos and townhomes to distinctive single-family residences.",
+  "image": "2026/09/LPK-Ariel-Cover.jpg",
+  "hero": "2026/09/CanalTF-scaled.jpg",
+  "intro": "<p>Buying a home in Lincoln Park offers access to Lincoln Park Zoo, the lakefront, neighborhood parks, and established dining and shopping corridors. Explore East Lincoln Park, the DePaul area, and the Armitage and Halsted districts for a variety of housing styles and settings.</p>",
+  "gallery": [
+   "2026/09/Lincoln-Park.webp",
+   "2026/09/556WGrantPl-scaled.jpg",
+   "2026/09/armitage-ave-.webp",
+   "2026/09/CanalTF-scaled.jpg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23749.182315846312!2d-87.66984187123461!3d41.921929683237074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd31bb9a2181f%3A0x19e7354e990f3992!2sLincoln%20Park%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793867264784!5m2!1sen!2sin"
+ },
+ {
+  "slug": "gold-coast",
+  "title": "Gold Coast",
+  "group": "chicago",
+  "order": 1,
+  "blurb": "Chicago’s Gold Coast is known for historic streets, distinguished architecture, and proximity to Lake Michigan. Housing includes vintage cooperatives, luxury condos, and landmark single-family homes.",
+  "image": "2026/09/GoldcoastCover.jpg",
+  "hero": "2026/09/Goldcoast3.webp",
+  "intro": "<p>Gold Coast real estate ranges from classic residences along Astor Street to full-service condominium buildings near the lakefront. Oak Street shopping, neighborhood restaurants, and nearby beaches contribute to its distinctive urban setting.</p>",
+  "gallery": [
+   "2026/09/Goldcoast3.webp",
+   "2026/09/Goldcoast2-scaled.webp",
+   "2026/09/Goldcoast-scaled.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11877.42229096872!2d-87.63565200048457!3d41.906714357501315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd35a4496d0ed%3A0xace21a6c41f409f4!2sGold%20Coast%2C%20Chicago%2C%20IL%2060610%2C%20USA!5e0!3m2!1sen!2sin!4v1793870059783!5m2!1sen!2sin"
+ },
+ {
+  "slug": "bucktown",
+  "title": "Bucktown",
+  "group": "chicago",
+  "order": 2,
+  "blurb": "Bucktown blends residential streets with independent shops, restaurants, and access to The 606. Buyers will find historic cottages, converted industrial spaces, condos, and contemporary single-family homes.",
+  "image": "2026/11/BucktownCover.jpg",
+  "hero": "2026/11/Bucktown-scaled.webp",
+  "intro": "<p>Buying in Bucktown offers a mix of traditional Chicago architecture and newer construction near Damen Avenue, neighborhood parks, and The 606 trail. Properties vary widely in lot size, outdoor space, and design, making careful comparisons especially useful.</p>",
+  "gallery": [
+   "2026/11/Bucktown-scaled.webp",
+   "2026/11/ClubLucky.jpg",
+   "2026/11/606.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23748.086740842384!2d-87.69644612122451!3d41.92487313174356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd2925e6a52b3%3A0x130435f762b521e2!2sBucktown%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793870278017!5m2!1sen!2sin"
+ },
+ {
+  "slug": "river-north",
+  "title": "River North",
+  "group": "chicago",
+  "order": 3,
+  "blurb": "River North offers high-rise living, converted lofts, art galleries, and an extensive dining scene near downtown Chicago. Many buildings feature skyline views and amenities.",
+  "image": "2026/09/River-NorthCover.jpg",
+  "hero": "2026/09/River-North.webp",
+  "intro": "<p>River North real estate includes warehouse conversions, boutique condo buildings, and contemporary residential towers. The neighborhood’s western riverfront area offers a different setting from the busier restaurant and gallery corridors, with options near parks and the Chicago River.</p>",
+  "gallery": [
+   "2026/09/River-North.webp",
+   "2026/09/Loop-Highrises-scaled.webp",
+   "2026/09/700NLarrabee-1-1-scaled.webp",
+   "2026/09/river-north-chicago.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5940.116948257164!2d-87.63946288519917!3d41.89159952115065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cb5eda6644b%3A0x2b2e901fc26da1f7!2sRiver%20North%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793870467919!5m2!1sen!2sin"
+ },
+ {
+  "slug": "evanston",
+  "title": "Evanston",
+  "group": "north-shore",
+  "order": 0,
+  "blurb": "Evanston offers Lake Michigan beaches, a substantial downtown, and the Northwestern University campus. Housing ranges from historic houses and two-flats to downtown condos and lakefront residences.",
+  "image": "2026/10/EvanstonCover-1-1.webp",
+  "hero": "2026/10/Evanston-Pond-scaled.jpg",
+  "intro": "<p>Evanston buyers can explore Downtown, Central Street, Main-Dempster Mile, and residential areas throughout the city. Each offers different housing choices and access to shopping, parks, CTA, and Metra, with property taxes and ownership costs deserving close review.</p>",
+  "gallery": [
+   "2026/10/Evanston-Pond-1-scaled.jpg",
+   "2026/10/evanston-fun-facts.webp",
+   "2026/10/EvanstonLakefront.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47406.277068068186!2d-87.740048471486!3d42.045489392757574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcffd34e80a77%3A0x6f21a10d05c0671a!2sEvanston%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793875436335!5m2!1sen!2sin"
+ },
+ {
+  "slug": "winnetka",
+  "title": "Winnetka",
+  "group": "north-shore",
+  "order": 1,
+  "blurb": "Known for its elegant homes, architectural heritage, tree-lined streets, and Lake Michigan shoreline, Winnetka combines a refined residential atmosphere with village shopping, parks, cultural amenities, and commuter rail access.",
+  "image": "2026/09/WinnetkaCover.webp",
+  "hero": "2026/09/Winnetka-Elder-Beach2.jpg",
+  "intro": "<p>Known for its elegant homes, architectural heritage, tree-lined streets, and Lake Michigan shoreline, Winnetka combines a refined residential atmosphere with village shopping, parks, cultural amenities, and commuter rail access.</p>",
+  "gallery": [
+   "2026/09/Winnetka.jpg",
+   "2026/09/Winnetka-Downtown-scaled.jpg",
+   "2026/09/Winnetka-Elder-Beach2.jpg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23679.642623663825!2d-87.76139647059281!3d42.108427538478274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fc439e55ac55b%3A0x74cbea8e834ddd63!2sWinnetka%2C%20IL%2060093%2C%20USA!5e0!3m2!1sen!2sin!4v1793874917958!5m2!1sen!2sin"
+ },
+ {
+  "slug": "streeterville",
+  "title": "Streeterville",
+  "group": "chicago",
+  "order": 4,
+  "blurb": "Streeterville offers lakefront condominium living near Navy Pier, the Magnificent Mile, and downtown cultural destinations. High-rise homes often feature lake or city views.",
+  "image": "2026/09/StreetervilleCover.jpg",
+  "hero": "2026/09/Streeterville-scaled.webp",
+  "intro": "<p>Buying a home in Streeterville means comparing established and newer condominium towers near Lake Michigan, the Chicago River, and major medical campuses. Building amenities, assessments, parking, and protected versus changing views are important property-specific considerations.</p>",
+  "gallery": [
+   "2026/09/Streeterville-scaled.webp",
+   "2026/09/Tribune.webp",
+   "2026/09/NAVY-PIER5.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11879.665927229216!2d-87.62331515049486!3d41.894653210539154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2caabfd640d1%3A0x86af0f869dc4b0af!2sStreeterville%2C%20Chicago%2C%20IL%2060611%2C%20USA!5e0!3m2!1sen!2sin!4v1793870974918!5m2!1sen!2sin"
+ },
+ {
+  "slug": "lake-view",
+  "title": "Lake View",
+  "group": "chicago",
+  "order": 5,
+  "blurb": "Lake View offers a broad mix of lakefront high-rises, vintage condos, townhomes, and single-family homes. Its local districts provide distinct shopping, dining, entertainment, and residential settings.",
+  "image": "2026/10/LakeviewCover.jpg",
+  "hero": "2026/10/lakeview_chicago-1.webp",
+  "intro": "<p>Explore East Lake view, West Lake view, Southport Corridor, Wrigleyville, and Northalsted when considering Lake View real estate. From lakefront recreation to neighborhood boutiques and transit connections, each area offers a different combination of housing and everyday conveniences.</p>",
+  "gallery": [
+   "2026/10/southport-corridor.webp",
+   "2026/10/Lakeview-Homes.webp",
+   "2026/10/shutterstock_1189954687-scaled.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23739.838708345236!2d-87.67270112114839!3d41.94702747050013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd3b1ec63a6dd%3A0xcdd989de96e03a9e!2sLake%20View%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793871156734!5m2!1sen!2sin"
+ },
+ {
+  "slug": "ravenswood",
+  "title": "Ravenswood",
+  "group": "chicago",
+  "order": 6,
+  "blurb": "Ravenswood is known for tree-lined streets, vintage buildings, and its distinctive rail-side industrial corridor. Buyers will find courtyard condos, two-flats, single-family homes, and converted loft spaces.",
+  "image": "2026/11/RavenswoodCover-2.webp",
+  "hero": "2026/11/Ravenswoodsm.webp",
+  "intro": "<p>Ravenswood’s commonly used boundaries overlap neighboring areas, including parts of Lincoln Square and Uptown. Explore the Ravenswood Avenue corridor and nearby residential streets for varied architecture, local businesses, creative spaces, and access to Metra and CTA service.</p>",
+  "gallery": [
+   "2026/11/Ravenswoodsm.webp",
+   "2026/11/Ravenswood-2.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11865.872646882752!2d-87.69570365043147!3d41.968757241864985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd21a32086071%3A0xa50e05fc481ee912!2sRavenswood%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793871327096!5m2!1sen!2sin"
+ },
+ {
+  "slug": "wicker-park",
+  "title": "Wicker Park",
+  "group": "chicago",
+  "order": 7,
+  "blurb": "Wicker Park combines historic architecture with independent shopping, restaurants, and a lively arts and music scene. Housing includes vintage condos, lofts, and substantial single-family homes.",
+  "image": "2026/11/farmers-marketCover.webp",
+  "hero": "2026/11/Bongo.webp",
+  "intro": "<p>Wicker Park real estate spans residential streets around its namesake park and the Milwaukee, Damen, and North Avenue corridors. Historic details, renovation quality, outdoor space, and proximity to commercial activity help distinguish individual properties.</p>",
+  "gallery": [
+   "2026/11/1027-_il_chi_wicker_park.webp",
+   "2026/11/Bongo.webp",
+   "2026/11/schller-WP.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11877.019209774397!2d-87.68774375048271!3d41.90888090695558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd2c5d9cb201f%3A0x9c95d9bc940da12f!2sWicker%20Park%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793871425758!5m2!1sen!2sin"
+ },
+ {
+  "slug": "south-loop",
+  "title": "South Loop",
+  "group": "chicago",
+  "order": 8,
+  "blurb": "South Loop offers condominium towers, converted lofts, and townhomes near Grant Park, the Museum Campus, and the lakefront. Its residential districts provide a variety of downtown living options.",
+  "image": "2026/11/South-LoopCover-1.webp",
+  "hero": "2026/11/South-Loop-Solider-Field.webp",
+  "intro": "<p>Explore Printer’s Row, Dearborn Park, Museum Park, and the Prairie District when searching South Loop homes. Buyers can compare historic buildings and newer developments with different views, amenities, parking arrangements, and association expenses.</p>",
+  "gallery": [
+   "2026/11/Prairie-Ave-South-Loop.webp",
+   "2026/11/BUCKINGHAM_FOUNTAIN.webp",
+   "2026/11/South-Loop-Solider-Field.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23771.696329791757!2d-87.64880577144233!3d41.861404613933814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2c8f3bbc18fb%3A0x91e24d68ed0a1370!2sSouth%20Loop%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793872473288!5m2!1sen!2sin"
+ },
+ {
+  "slug": "lincoln-square",
+  "title": "Lincoln Square",
+  "group": "chicago",
+  "order": 9,
+  "blurb": "Lincoln Square combines a recognizable neighborhood shopping district with residential streets and a mix of vintage and newer homes. Giddings Plaza, local restaurants, and cultural venues anchor its community identity.",
+  "image": "2026/11/Lincoln-SquareCover-1-1.webp",
+  "hero": "2026/11/lincolnsquare.webp",
+  "intro": "<p>Lincoln Square real estate includes condos, two-flats, and single-family homes near the Lincoln Avenue business district and surrounding parks. Nearby Ravenswood Gardens and Ravenswood Manor offer additional residential settings worth exploring, though local neighborhood boundaries overlap.</p>",
+  "gallery": [
+   "2026/11/lincolnsquare.webp",
+   "2026/11/LincolnSquareHomes-1.webp",
+   "2026/11/chicago_brauhaus-1.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23729.028862156752!2d-87.71108157104862!3d41.97604845576628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd20284200c39%3A0x669e1ba67109983d!2sLincoln%20Square%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793872583918!5m2!1sen!2sin"
+ },
+ {
+  "slug": "new-eastside-lakeshore-east",
+  "title": "New Eastside / Lakeshore East",
+  "group": "chicago",
+  "order": 10,
+  "blurb": "New Eastside offers downtown high-rise living between the Chicago River, Lake Michigan, and Millennium Park. Lakeshore East is the planned residential development within the broader neighborhood.",
+  "image": "2026/11/New-East-SideCover-1.webp",
+  "hero": "2026/11/New-East-Side-1-scaled.webp",
+  "intro": "<p>New Eastside and Lakeshore East real estate primarily consists of condominium towers with varying lake, river, park, and skyline views. Lakeshore East Park and nearby downtown destinations are key attractions; building services, assessments, parking, and access routes vary by property.</p>",
+  "gallery": [
+   "2026/11/New-East-Side-1-scaled.webp",
+   "2026/11/27_201NWestshore_905_101_LakeshoreEastPark_HiRes-scaled.jpg",
+   "2026/11/Stregis.jpg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5940.580782071964!2d-87.6244418852!3d41.88661152177618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2b57c07d7a8d%3A0x66812ce3ab27efae!2sNew%20Eastside%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793872748089!5m2!1sen!2sin"
+ },
+ {
+  "slug": "north-center",
+  "title": "North Center",
+  "group": "chicago",
+  "order": 11,
+  "blurb": "North Center offers residential streets, neighborhood businesses, and a mix of historic houses, two-flats, and newer construction. Local parks and the Lincoln Avenue corridor contribute to its appeal.",
+  "image": "2026/11/North-CenterCover.jpg",
+  "hero": "2026/11/North-center.webp",
+  "intro": "<p>North Center home searches often include St. Ben’s and residential blocks near the Lincoln, Damen, and Irving Park Road corridors. Buyers can compare vintage condos, renovated houses, and new construction, with particular attention to lot size, layout, and outdoor space.</p>",
+  "gallery": [
+   "2026/11/North-center.webp",
+   "2026/11/North-Center-1.webp",
+   "2026/11/NC.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23739.863862507857!2d-87.70570007114863!3d41.946959920534404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd26db4d6dfe3%3A0x2f2dd1f2838e3694!2sNorth%20Center%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793872815286!5m2!1sen!2sin"
+ },
+ {
+  "slug": "logan-square",
+  "title": "Logan Square",
+  "group": "chicago",
+  "order": 12,
+  "blurb": "Logan Square is known for its historic boulevards, distinctive architecture, and independent dining and shopping scene. Housing ranges from vintage condos and two-flats to restored houses and contemporary construction.",
+  "image": "2026/11/LoganSquareCover.jpg",
+  "hero": "2026/11/Logan-Square-2.webp",
+  "intro": "<p>Logan Square real estate includes properties along the boulevard system and surrounding residential streets, with additional options around Palmer Square. Access to the Blue Line, neighborhood parks, and commercial corridors varies by location, giving buyers several different settings to consider.</p>",
+  "gallery": [
+   "2026/11/Logan-Square.jpg",
+   "2026/11/LoganSqaure.png",
+   "2026/11/Logan.webp",
+   "2026/11/Logan-Square-2-1.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23748.82332834196!2d-87.73003032123133!3d41.922894182747676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcd657cef0eb1%3A0x869220375a9604d3!2sLogan%20Square%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793873627912!5m2!1sen!2sin"
+ },
+ {
+  "slug": "west-town",
+  "title": "West Town",
+  "group": "chicago",
+  "order": 13,
+  "blurb": "West Town brings together historic residential streets, creative businesses, and a wide range of housing styles. Ukrainian Village, East Village, and Noble Square each contribute their own character.",
+  "image": "2026/11/Ukrainian-VillageCover-2.jpg",
+  "hero": "2026/11/West-Town.jpg",
+  "intro": "<p>Buying in West Town offers opportunities to compare workers’ cottages, brick two-flats, condos, and contemporary single-family homes. Ukrainian Village, East Village, and Noble Square provide distinct local settings, while Chicago Avenue and nearby commercial corridors offer shopping and dining.</p>",
+  "gallery": [
+   "2026/11/West-Town.jpg",
+   "2026/11/WestTownMural.webp",
+   "2026/11/WestTown606.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23756.55659563661!2d-87.69384252130266!3d41.90211304329057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2d3119554915%3A0x51c63597974de311!2sWest%20Town%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793873926898!5m2!1sen!2sin"
+ },
+ {
+  "slug": "andersonville",
+  "title": "Andersonville",
+  "group": "chicago",
+  "order": 14,
+  "blurb": "Andersonville centers on a distinctive Clark Street shopping and dining district with Swedish-American roots. Nearby streets offer vintage condos, two-flats, and single-family homes.",
+  "image": "2026/11/andersonvilleCover-1.webp",
+  "hero": "2026/11/Andersonville-scaled.webp",
+  "intro": "<p>Andersonville overlaps portions of Edgewater and Uptown, with a neighborhood identity shaped by independent businesses and historic architecture. Buyers will find varied housing near Clark Street and surrounding residential blocks, with differences in parking, outdoor space, and access to transit.</p>",
+  "gallery": [
+   "2026/11/Andersonville-scaled.webp",
+   "2026/11/AndersonvilleShopping.webp",
+   "2026/11/AndersonvilleHomes-.avif"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11863.454100143877!2d-87.67806720042034!3d41.981739838590926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd188be9604af%3A0x1edd422815a29830!2sAndersonville%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874026003!5m2!1sen!2sin"
+ },
+ {
+  "slug": "roscoe-village",
+  "title": "Roscoe Village",
+  "group": "chicago",
+  "order": 15,
+  "blurb": "Roscoe Village combines a neighborhood shopping street with residential blocks of houses, two-flats, and condos. Roscoe Street’s restaurants and independent businesses give the area a recognizable center.",
+  "image": "2026/11/roscoevillageCover.png",
+  "hero": "2026/11/Roscoe-Village2.jpg",
+  "intro": "<p>Roscoe Village real estate includes historic homes, renovated properties, and newer construction in the broader North Center community area. Buyers can explore different lot sizes and layouts while comparing proximity to local businesses, parks, and transportation.</p>",
+  "gallery": [
+   "2026/11/Roscoe-Village2.jpg",
+   "2026/11/01_2211WRoscoe_3W_571_FrontView_HiRes-scaled.jpg",
+   "2026/11/RoscoeVillageFest.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11870.63320992677!2d-87.69514155045336!3d41.94319329830974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd266501f9d3d%3A0x68bdc351510687d8!2sRoscoe%20Village%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874213255!5m2!1sen!2sin"
+ },
+ {
+  "slug": "irving-park-old-irving-park",
+  "title": "Irving Park / Old Irving Park",
+  "group": "chicago",
+  "order": 16,
+  "blurb": "Irving Park offers varied residential settings, while Old Irving Park is particularly known for historic architecture and some larger city lots. Buyers will find single-family homes, condos, and multi-unit properties.",
+  "image": "2026/11/Old-IrvingCover.jpg",
+  "hero": "2026/11/Horner-scaled.webp",
+  "intro": "<p>Irving Park real estate includes established houses and newer developments across several local districts, including Old Irving Park and Independence Park. Lot dimensions, architectural styles, and access to Metra, CTA, and expressways vary significantly by location.</p>",
+  "gallery": [
+   "2026/11/Horner-scaled.webp",
+   "2026/11/Old-Irving-Park-Street.webp",
+   "2026/11/3821NChristiana-1-scaled.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23737.411651265185!2d-87.74173022112599!3d41.95354476719186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcdbec3ad021b%3A0x2d97652154d907f8!2sIrving%20Park%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874293711!5m2!1sen!2sin"
+ },
+ {
+  "slug": "the-loop",
+  "title": "The Loop",
+  "group": "chicago",
+  "order": 17,
+  "blurb": "The Loop places buyers near Chicago’s business district, theaters, cultural institutions, and riverfront. Residential options include converted historic buildings and contemporary condominium towers.",
+  "image": "2026/11/Loop-Chicago-RiverCover-1.webp",
+  "hero": "2026/11/The-Loop.jpg",
+  "intro": "<p>Buying a home in the Loop offers access to destinations such as Millennium Park, the Chicago Riverwalk, and the theater district. Compare building character, assessments, parking, and the surrounding daytime and evening activity; explore New Eastside separately for additional lakefront-adjacent options.</p>",
+  "gallery": [
+   "2026/11/The-Loop.jpg",
+   "2026/11/Chicago-Theatre-scaled.jpg",
+   "2026/11/the-loop-River.webp",
+   "2026/11/Loop-Highrises-scaled.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23765.153011152805!2d-87.64101487138198!3d41.8790025550114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cbb24a58c1f%3A0x469c0c8118eb74b2!2sChicago%20Loop%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874363982!5m2!1sen!2sin"
+ },
+ {
+  "slug": "edgewater",
+  "title": "Edgewater",
+  "group": "chicago",
+  "order": 18,
+  "blurb": "Edgewater combines lakefront condominium buildings with vintage apartments and residential streets farther inland. Broadway’s businesses and neighborhood beaches help shape its varied settings.",
+  "image": "2026/11/edgewaterCover.jpg",
+  "hero": "2026/11/Edgewater3-scaled.jpg",
+  "intro": "<p>Edgewater homebuyers can explore lakefront high-rises, courtyard condos, and houses in areas such as Edgewater Glen and Lakewood Balmoral. Housing style, outdoor space, building amenities, and transportation options differ substantially across the neighborhood.</p>",
+  "gallery": [
+   "2026/11/Edgewater3-scaled.jpg",
+   "2026/11/edgewater-chicago.webp",
+   "2026/11/EdgewaterShops.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23724.873548109066!2d-87.68179392101027!3d41.98719980010313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd19cf0b9c3e1%3A0xb5882eaececf9dda!2sEdgewater%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874464376!5m2!1sen!2sin"
+ },
+ {
+  "slug": "little-italy-university-village",
+  "title": "Little Italy / University Village",
+  "group": "chicago",
+  "order": 19,
+  "blurb": "Little Italy and University Village offer historic Chicago character near UIC, Taylor Street restaurants, and neighborhood parks. Housing includes vintage properties, condos, townhomes, and newer developments.",
+  "image": "2026/11/UV-THsCover.webp",
+  "hero": "2026/11/Little-Italy-Condos.webp",
+  "intro": "<p>Little Italy and University Village offer historic Chicago character near UIC, Taylor Street restaurants, and neighborhood parks. Housing includes vintage properties, condos, townhomes, and newer developments.</p>",
+  "gallery": [
+   "2026/11/Little-Italy-Condos.webp",
+   "2026/11/Little-Italy.webp",
+   "2026/11/UV.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11884.694572045304!2d-87.66592035051801!3d41.86761036734801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2d1cb514cf3d%3A0x17aa02bd083daace!2sLittle%20Italy%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874548720!5m2!1sen!2sin"
+ },
+ {
+  "slug": "uptown",
+  "title": "Uptown",
+  "group": "chicago",
+  "order": 20,
+  "blurb": "Uptown combines historic entertainment venues, distinctive architecture, and access to lakefront parks and beaches. Buyers will find vintage condos, courtyard buildings, high-rises, and single-family homes.",
+  "image": "2026/11/UptownCover.avif",
+  "hero": "2026/11/Uptown-scaled.jpg",
+  "intro": "<p>Uptown real estate includes local areas such as Buena Park, Sheridan Park, and Margate Park. From residential blocks to the Broadway entertainment corridor and lakefront buildings, the neighborhood offers varied architectural styles, amenities, and ownership costs.</p>",
+  "gallery": [
+   "2026/11/Uptown-scaled.jpg",
+   "2026/11/Uptown-Theatre.avif"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23732.721194392634!2d-87.67328002108272!3d41.96613756079872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd3d031cb395b%3A0xa7d0396332ce8e24!2sUptown%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874636911!5m2!1sen!2sin"
+ },
+ {
+  "slug": "rogers-park",
+  "title": "Rogers Park",
+  "group": "chicago",
+  "order": 21,
+  "blurb": "Rogers Park offers neighborhood beaches, a diverse mix of local businesses, and housing near Loyola University. Properties include courtyard condos, lakefront residences, and single-family homes.",
+  "image": "2026/11/Rogers-ParkCover.jpg",
+  "hero": "2026/11/rogerspark-scaled.jpg",
+  "intro": "<p>Rogers Park home searches can include the Glenwood Avenue arts district, Loyola-area streets, and residential blocks near lakefront parks. Buyers should compare building condition, association finances, parking, and transportation access; West Ridge, also called West Rogers Park, is a separate area.</p>",
+  "gallery": [
+   "2026/11/rogerspark-1-scaled.jpg",
+   "2026/11/RP.webp",
+   "2026/11/Loyola.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23716.17751003459!2d-87.69024697093002!3d42.01052898825252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd1b22e600a1b%3A0x4563a32ece409c44!2sRogers%20Park%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874721765!5m2!1sen!2sin"
+ },
+ {
+  "slug": "glencoe",
+  "title": "Glencoe",
+  "group": "north-shore",
+  "order": 2,
+  "blurb": "Glencoe combines Lake Michigan shoreline, established residential streets, and a compact village center. Homes range from historic residences to contemporary designs on varied lot sizes.",
+  "image": "2026/10/GlencoeCover.jpg",
+  "hero": "2026/10/Glencoe-scaled.jpg",
+  "intro": "<p>Glencoe real estate offers access to village shopping, Glencoe Beach, Writers Theatre, and the Chicago Botanic Garden. Buyers can explore lakefront properties and inland residential settings, comparing architecture, grounds, maintenance needs, and proximity to Metra.</p>",
+  "gallery": [
+   "2026/10/Glencoe-scaled.jpg",
+   "2026/10/Glencoe-Beach.jpg",
+   "2026/10/Glencoe-1.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23669.988390032733!2d-87.78384052050367!3d42.1342660253294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e3571840d0ea9%3A0x4dcb30594de57137!2sGlencoe%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793874816287!5m2!1sen!2sin"
+ },
+ {
+  "slug": "wilmette",
+  "title": "Wilmette",
+  "group": "north-shore",
+  "order": 3,
+  "blurb": "Wilmette combines lakefront parks, an established village center, and residential neighborhoods with varied housing styles. Buyers will find historic houses, newer homes, townhomes, and condos.",
+  "image": "2026/09/WilmetteCover.jpg",
+  "hero": "2026/09/Wilmette-scaled.jpeg",
+  "intro": "<p>Wilmette real estate ranges from the older homes of East Wilmette and the village-center area to varied residential settings farther west. Gillson Park, local shopping, and transportation options are useful reference points when comparing location and everyday convenience.</p>",
+  "gallery": [
+   "2026/09/1420SheridanU5F38-1-scaled.webp",
+   "2026/09/shutterstock_1839006739-scaled.jpg",
+   "2026/09/Wilmette-scaled.jpg",
+   "2026/09/Wilmette-1-scaled.jpeg",
+   "2026/09/PlazaDelAgo.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47382.59134585117!2d-87.77018552104582!3d42.07722226006664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fc5e2c521b1b9%3A0x86cd823c9f7a85e6!2sWilmette%2C%20IL%2060091%2C%20USA!5e0!3m2!1sen!2sin!4v1793875056103!5m2!1sen!2sin"
+ },
+ {
+  "slug": "glenview",
+  "title": "Glenview",
+  "group": "north-shore",
+  "order": 4,
+  "blurb": "Glenview offers a broad selection of houses, townhomes, and condos near parks, shopping, and recreation. Its residential settings range from established neighborhoods to newer planned developments.",
+  "image": "2026/10/Glenview_IL_Cover.webp",
+  "hero": "2026/10/348s.webp",
+  "intro": "<p>Glenview real estate includes Downtown Glenview, The Glen, and surrounding residential neighborhoods with varied lot sizes and home styles. Buyers can compare access to Metra, park district facilities, shopping, and major roads alongside property condition and ongoing costs.</p>",
+  "gallery": [
+   "2026/10/348s.webp",
+   "2026/10/2171-Patriot.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47382.59134585117!2d-87.77018552104582!3d42.07722226006664!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fc7e07a78646f%3A0x58dae4b8989413ea!2sGlenview%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793875203392!5m2!1sen!2sin"
+ },
+ {
+  "slug": "northbrook",
+  "title": "Northbrook",
+  "group": "north-shore",
+  "order": 5,
+  "blurb": "Northbrook offers varied housing, established neighborhoods, and a downtown with shops, restaurants, and Metra service. Buyers can choose among single-family homes, townhomes, and condominium communities.",
+  "image": "2026/10/NorthbookCover.jpeg",
+  "hero": "2026/10/Northbrook-scaled.jpg",
+  "intro": "<p>Northbrook real estate spans older residential blocks, newer construction, and communities with shared amenities. Downtown Northbrook, local parks, and shopping destinations provide useful reference points when comparing location, home style, association obligations, and transportation needs.</p>",
+  "gallery": [
+   "2026/10/Northbrook-scaled.jpg",
+   "2026/10/NBK-House-scaled.jpg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47376.024852770744!2d-87.86747407092369!3d42.08601625100528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fba351c0abd47%3A0x12f63c61fae9bbb8!2sNorthbrook%2C%20IL%2060062%2C%20USA!5e0!3m2!1sen!2sin!4v1793875241214!5m2!1sen!2sin"
+ },
+ {
+  "slug": "kenilworth",
+  "title": "Kenilworth",
+  "group": "north-shore",
+  "order": 6,
+  "blurb": "Kenilworth is a small North Shore village known for distinctive architecture, landscaped residential streets, and its Lake Michigan setting. Housing is predominantly single-family, including substantial historic residences.",
+  "image": "2026/10/KenilworthCover.jpg",
+  "hero": "2026/10/Kenilworth-Water-Dept.-Lake-4-scaled.jpg",
+  "intro": "<p>Kenilworth real estate offers a limited and varied selection of homes on both sides of Green Bay Road, with differences in lot size, age, and proximity to the lake and Metra station. Buyers should carefully evaluate renovation history, maintenance needs, and the features of each property.</p>",
+  "gallery": [
+   "2026/10/Kenilworth-Water-Dept.-Lake-4-scaled.jpg",
+   "2026/10/Kenilworth-Commercial-District-6-scaled.jpeg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11843.444785771848!2d-87.72468715032836!3d42.08902341150776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fc60a8fc1c8d1%3A0x64ab9f2bdbb507dc!2sKenilworth%2C%20IL%2060043%2C%20USA!5e0!3m2!1sen!2sin!4v1793875285366!5m2!1sen!2sin"
+ },
+ {
+  "slug": "highland-park",
+  "title": "Highland Park",
+  "group": "north-shore",
+  "order": 7,
+  "blurb": "Highland Park combines lakefront recreation, a downtown shopping district, and a broad range of residential architecture. Homes include historic residences, midcentury designs, newer construction, and condos.",
+  "image": "2026/10/HPKCover.webp",
+  "hero": "2026/10/highland-park.jpg",
+  "intro": "<p>Highland Park buyers can explore Downtown Highland Park, Ravinia, Braeside, and other residential settings throughout the city. Rosewood Beach, Ravinia Festival, parks, and Metra connections contribute to the area’s character, while ravine and lakefront properties warrant specialized evaluation.</p>",
+  "gallery": [
+   "2026/10/highland-park-1.jpg",
+   "2026/10/Ravinia_Tyler_Gate.jpg"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47299.96868511108!2d-87.84672851950997!3d42.18776369610615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fc183736df39f%3A0xaad42498ad24e401!2sHighland%20Park%2C%20IL%2060035%2C%20USA!5e0!3m2!1sen!2sin!4v1793875358782!5m2!1sen!2sin"
+ },
+ {
+  "slug": "west-loop-fulton-market",
+  "title": "West Loop / Fulton Market",
+  "group": "chicago",
+  "order": 22,
+  "blurb": "West Loop and Fulton Market combine former warehouse architecture with contemporary condos, celebrated restaurants, and neighborhood parks. Housing ranges from industrial lofts to newer luxury residences.",
+  "image": "2026/11/West-LoopCover.jpg",
+  "hero": "2026/11/WestLoop-scaled.webp",
+  "intro": "<p>West Loop real estate offers access to the Randolph Street dining corridor, Fulton Market, Mary Bartelme Park, and Skinner Park. Buyers can compare loft conversions, boutique developments, and amenity buildings, each offering different layouts, finishes, and ownership costs.</p>",
+  "gallery": [
+   "2026/11/WestLoop-scaled.webp",
+   "2026/11/West-Loop2-1.webp",
+   "2026/11/210-240-S-Green.webp",
+   "2026/11/WestLoop_.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.2860977558944!2d-87.65824978883636!3d41.88670386475679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2cd093933467%3A0x556414fe15df6c1f!2sW%20Fulton%20Market%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793870888239!5m2!1sen!2sin"
+ },
+ {
+  "slug": "old-town",
+  "title": "Old town",
+  "group": "chicago",
+  "order": 23,
+  "blurb": "Old Town pairs historic character with neighborhood restaurants, theaters, and convenient access to downtown and the lakefront. Homes include vintage apartments, condos, townhomes, and single-family residences.",
+  "image": "2026/10/Old-TownCover.jpeg",
+  "hero": "2026/10/Old-Town-Homes.webp",
+  "intro": "<p>Old Town buyers can explore the Wells Street corridor and the historic streets of Old Town Triangle, which extends into Lincoln Park. Architectural character, outdoor space, parking, and building type vary considerably across this established Chicago neighborhood.</p>",
+  "gallery": [
+   "2026/10/Old-Town-Homes.webp",
+   "2026/10/OldTownArtFair.webp",
+   "2026/10/Old-Town-70.webp"
+  ],
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11876.599282523717!2d-87.65076935048079!3d41.911137906387026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fd338b681a771%3A0xea2fa7cff9cd6378!2sOld%20Town%2C%20Chicago%2C%20IL%2C%20USA!5e0!3m2!1sen!2sin!4v1793870594798!5m2!1sen!2sin"
+ }
+]

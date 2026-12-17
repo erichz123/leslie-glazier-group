@@ -1,0 +1,5 @@
+---
+import Base from '../layouts/Base.astro'; import '../styles/blog.css'; import Hero from './Hero.astro'; import PostCard from './PostCard.astro'; import pages from '../data/pages.json';
+const { name, posts } = Astro.props;
+---
+<Base title={`${name} Articles`} description={`Articles about ${name} from Chicago real estate broker Leslie Glazier.`}><main><Hero hero={{ ...pages.blog.hero, lines: [{ kind: 'main', text: name }] }} /><section class="blog-section section-gap"><div class="container"><div class="row gy-4">{posts.map((p: any) => <PostCard post={p} />)}</div></div></section></main></Base>

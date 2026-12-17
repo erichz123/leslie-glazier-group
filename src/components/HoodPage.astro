@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro'; import Hero from './Hero.astro'; import Thumb from './Thumb.astro'; import { rich, plain, clip } from '../lib/media';
+const { item: n } = Astro.props;
+---
+<Base bodyClass="single-neighbourhoods" title={`${n.title} Homes & Real Estate`} description={clip(plain(n.intro))} image={n.hero}><main>
+  <Hero hero={{ image: n.hero, lines: [{ kind: 'main', text: n.title }], description: '' }} />
+  <section class="Park-section section-gap"><div class="container"><div class="Park-details"><div class="post-excerpt mb-4" set:html={rich(n.intro)} />
+    <div class="post-main-items mb-4">{n.gallery.map((g: string, i: number) => <div class="neighborhood-gallery-item"><Thumb src={g} alt={`${n.title}, photo ${i + 1}`} /></div>)}</div>
+    {n.map && <div class="neighborhood-map"><iframe src={n.map} title={`Map of ${n.title}`} width="600" height="450" style="border:0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>}
+  </div></div></section>
+</main></Base>
